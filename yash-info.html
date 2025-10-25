@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discourse by Shri Yashoratna Vijayji Maharaj</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Apply fonts */
+        body {
+            font-family: 'Inter', 'Noto Sans Gujarati', 'Noto Sans Devanagari', sans-serif;
+        }
+        
+        /* Custom styles for language-specific fonts */
+        html[lang="gu"] body {
+            font-family: 'Noto Sans Gujarati', 'Inter', sans-serif;
+        }
+        
+        html[lang="hi"] body {
+            font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+        }
+
+        html[lang="en"] body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Styling for the main content paragraphs */
+        .content-body p {
+            margin-bottom: 1rem; /* space between paragraphs */
+            line-height: 1.7;    /* readability */
+        }
+        .content-body ul {
+            list-style-type: disc;
+            margin-left: 1.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.7;
+        }
+        .content-body li {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-gray-800">
+
+    <div class="container mx-auto max-w-2xl p-4 sm:p-6 md:p-8 space-y-6">
+
+        <!-- Header Card -->
+        <header class="bg-white shadow-xl rounded-2xl p-6 text-center">
+            <h1 id="main-title" class="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-indigo-600 to-purple-600 text-transparent bg-clip-text pb-2">
+                શ્રી યશરત્ન વિજયજી મહારાજાનું પ્રવચન
+            </h1>
+            <p id="main-subtitle" class="text-xl sm:text-2xl font-semibold text-gray-700 mt-1">
+                નવા વર્ષનો સાચો અર્થ અને 'નમો' ની સાધના
+            </p>
+            <p class="text-md text-indigo-500 font-medium mt-4">
+                સ્થળ: શ્રી સિદ્ધવડ, પાલીતાણા
+            </p>
+        </header>
+
+        <!-- Language Selector -->
+        <nav class="flex justify-center gap-3 my-6">
+            <button id="btn-gu" onclick="changeLanguage('gu')" class="lang-btn bg-indigo-600 text-white font-semibold py-2 px-5 rounded-full shadow-md transition-all duration-300">
+                ગુજરાતી
+            </button>
+            <button id="btn-hi" onclick="changeLanguage('hi')" class="lang-btn bg-white text-indigo-600 font-semibold py-2 px-5 rounded-full shadow-md transition-all duration-300 border border-indigo-200 hover:bg-indigo-50">
+                हिन्दी
+            </button>
+            <button id="btn-en" onclick="changeLanguage('en')" class="lang-btn bg-white text-indigo-600 font-semibold py-2 px-5 rounded-full shadow-md transition-all duration-300 border border-indigo-200 hover:bg-indigo-50">
+                English
+            </button>
+        </nav>
+
+        <!-- Dynamic Content Area -->
+        <main id="content-container" class="space-y-6">
+            <!-- Content will be injected here by JavaScript -->
+        </main>
+
+        <!-- Contact Card -->
+        <footer class="bg-white shadow-xl rounded-2xl p-6 text-center mt-8">
+            <p id="contact-title" class="text-lg font-semibold text-gray-700 mb-3">વધુ માહિતી માટે સંપર્ક કરો:</p>
+            <p class="text-xl font-bold text-indigo-700">Manish V. Shah</p>
+            <p class="text-lg text-gray-600 mt-1">WhatsApp: 94299 26447</p>
+            <p class="text-md text-gray-500 mt-1">(Vadodara)</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // Store all content in a single object
+        const contentData = {
+            // ===========================================
+            // GUJARATI CONTENT (ગુજરાતી)
+            // ===========================================
+            gu: {
+                htmlLang: "gu",
+                mainTitle: "શ્રી યશરત્ન વિજયજી મહારાજાનું પ્રવચન",
+                mainSubtitle: "નવા વર્ષનો સાચો અર્થ અને 'નમો' ની સાધના",
+                contactTitle: "વધુ માહિતી માટે સંપર્ક કરો:",
+                sections: [
+                    {
+                        title: "૧. પ્રસ્તાવના: નવા વર્ષની સાચી નૂતનતા",
+                        content: `
+                            <p>પ્રવચનની શરૂઆત એ સ્પષ્ટતા સાથે થાય છે કે નવા વર્ષનો સાચો અર્થ કેલેન્ડરના પાનાને ફેરવવાનો નથી, પરંતુ જીવનમાં વાસ્તવિક પરિવર્તન લાવવાનો છે. આ "નૂતનતા" જૂની આદતોના પુનરાવર્તન માટે નથી, પરંતુ આધ્યાત્મિક પરિવર્તન માટેનો દિવસ છે.</p>
+                            <p>આ પરિવર્તનનો પાયો 'સ્વ'ને કેન્દ્રમાંથી હટાવીને પરમાત્માને સ્થાપિત કરવાનો છે. જીવનની સૌથી મોટી ભૂલ 'સ્વ'ને કેન્દ્રમાં રાખીને પરમાત્માને પરિઘ પર રાખવાની છે. નવા વર્ષનો સંકલ્પ આ ક્રમને ઉલટાવવાનો છે.</p>
+                            <p>સાચી નૂતનતા ત્યારે આવે છે જ્યારે અજ્ઞાન ઓગળી જાય અને વ્યક્તિ "અરિહંતની આંખોથી દુનિયા ઓળખાય." આનો અર્થ છે કે પોતાના પૂર્વગ્રહો, કલ્પનાઓ અને અભિપ્રાયોને ત્યાગીને પરમાત્માની દ્રષ્ટિથી સૃષ્ટિનું મૂલ્યાંકન કરવું.</p>
+                        `
+                    },
+                    {
+                        title: "૨. શ્રેષ્ઠ મુહૂર્ત: સાધનાનો પ્રારંભ",
+                        content: `
+                            <p>જીવન બદલવા, સાધના શરૂ કરવા અને ઉર્ધ્વગતિ પ્રાપ્ત કરવા માટે શ્રેષ્ઠ સમય કયો? શાસ્ત્રકારોના મતે, આખા વર્ષમાં આવતા મુહૂર્તોમાં સૌથી શ્રેષ્ઠ મુહૂર્ત "તમારું વર્તમાન" છે.</p>
+                            <p>જે ક્ષણે સાધક સાધના કરવાનો દ્રઢ નિર્ણય કરે છે, તે જ ક્ષણ શ્રેષ્ઠ છે. ઇતિહાસમાં એવું કોઈ મુહૂર્ત, નક્ષત્ર કે રાશિ નથી કે જેમાં નિર્ણય કરીને સાધના કરનાર અનંત આત્માઓ મોક્ષને ન પામ્યા હોય. આથી, બેસતા વર્ષનો આ દિવસ, જે આપણી વર્તમાન ક્ષણ છે, તે પોતાના પરમાત્મ સ્વરૂપ સાથે ભળી જવા માટેનું શ્રેષ્ઠ મુહૂર્ત છે.</p>
+                        `
+                    },
+                    {
+                        title: "૩. કેન્દ્રીય સાધના: 'નમો'",
+                        content: `
+                            <p>બેસતા વર્ષના દિવસે, સદગુરુના મુખેથી સમગ્ર વર્ષ માટે એક કેન્દ્રીય સાધના આપવામાં આવી છે, અને તે છે "નમો". આ સાધના માત્ર સાંભળવા માટે નથી, પરંતુ જીવનના દરેક પાસામાં તેને જીવવાની છે. ખાતા, પીતા, સૂતા, જાગતા - દરેક પ્રવૃત્તિ અને વિચારમાં "નમો" નો ભાવ જીવંત રાખવાનો છે.</p>
+                            <p>"નમો" મંત્ર એ જીવનની વિવિધ નકારાત્મક વૃત્તિઓનો ઉકેલ છે:</p>
+                            <ul>
+                                <li><strong>અહંકાર:</strong> જ્યારે "હું આ છું" એવો ભાવ જાગે, ત્યારે "નમો" બોલવાનું છે.</li>
+                                <li><strong>દ્વેષ:</strong> જ્યારે બીજા પ્રત્યે રોષ, દ્વેષ કે આવેશ જન્મે, ત્યારે આ સૂત્રનું સ્મરણ કરવાનું છે.</li>
+                                <li><strong>મોહ:</strong> જ્યારે આસક્તિ, આકર્ષણ કે આડંબર ઘેરી વળે, ત્યારે મોહના પાસાઓને ખંખેરવા માટે "નમો" નો પ્રયોગ કરવાનો છે.</li>
+                                <li><strong>ચંચળતા:</strong> જ્યારે લાગણીઓની ઉથલપાથલ જીવનમાં ચડતી-પડતી લાવે, ત્યારે સ્થિર પરમ તત્વનો આશ્રય લેવા માટે "નમો" ની સાધના છે.</li>
+                            </ul>
+                        `
+                    },
+                    {
+                        title: "૪. 'નમો' ના પાંચ ગહન અર્થ",
+                        content: `
+                            <p>"નમો" શબ્દ માત્ર નમન નથી, પરંતુ તે પાંચ ગહન ભાવોનું પ્રતીક છે. આ પાંચ અર્થોને જીવનમાં ઉતારવાથી સંપૂર્ણ મંગલની પ્રાપ્તિ થાય છે.</p>
+                        `
+                    },
+                    {
+                        title: "૪.૧. ભક્તિ (Devotion)",
+                        card: true, // Special styling for the 5 points
+                        content: `
+                            <p><strong>અર્થ: સ્વનું સંપૂર્ણ વિસર્જન.</strong></p>
+                            <p>"હવે હું નથી, હવે પરમાત્મા છે." પોતાની શૂન્યતામાં પરમાત્માના પદાર્પણનું નામ ભક્તિ છે. આ ભાવ સાથે, દરેક વ્યક્તિમાં - ભલે તે ગ્રાહક હોય કે પરિવારનો સભ્ય - પરમાત્માનું જ દર્શન થાય છે.</p>
+                        `
+                    },
+                    {
+                        title: "૪.૨. સમર્પણ (Surrender)",
+                        card: true,
+                        content: `
+                            <p><strong>અર્થ: સદગુરુને સંપૂર્ણ શરણાગતિ.</strong></p>
+                            <p>આનો અર્થ છે સદગુરુના ચરણે પોતાનું જીવન સોંપી દેવું. પોતાના નિર્ણયો અને ઇચ્છાઓને બદલે, સદગુરુના આદેશ અનુસાર જીવન જીવવાનો સંકલ્પ. તે આત્મ-અર્પણનો ભાવ છે.</p>
+                        `
+                    },
+                    {
+                        title: "૪.૩. મૈત્રી (Friendship)",
+                        card: true,
+                        content: `
+                            <p><strong>અર્થ: સર્વ જીવો પ્રત્યે નિસ્વાર્થ સ્નેહ.</strong></p>
+                            <p>કોઈ વિવાદ, વિકલ્પ કે અભિપ્રાય વિના દરેક જીવમાં રહેલા પરમાત્મા તત્વનો સ્વીકાર કરવો. સંબંધો સ્વાર્થ કે કામના પર આધારિત ન રહેતા, કેવળ શુદ્ધ સ્નેહ પર આધારિત બને છે.</p>
+                        `
+                    },
+                    {
+                        title: "૪.૪. તૃપ્તિ (Contentment)",
+                        card: true,
+                        content: `
+                            <p><strong>અર્થ: સંપૂર્ણ સંતોષ અને રાજીપો.</strong></p>
+                            <p>"હું જે છું એમાં રાજી છું. જેવા સંયોગોમાં છું એમાં રાજી છું." પોતાની પરિસ્થિતિ, સંબંધો કે વાતાવરણ પ્રત્યે કોઈ વિરોધ ન હોવો એ જ તૃપ્તિ છે.</p>
+                        `
+                    },
+                    {
+                        title: "૪.૫. સર્વસ્વીકાર (Universal Acceptance)",
+                        card: true,
+                        content: `
+                            <p><strong>અર્થ: દરેક પરિસ્થિતિનો સંપૂર્ણ સ્વીકાર.</strong></p>
+                            <p>જ્યારે આપણે કોઈના વિપક્ષમાં નથી હોતા, ત્યારે કોઈ આપણા વિપક્ષમાં હોઈ શકતું નથી. આ સ્વીકારભાવથી જીવનમાં વિખવાદને બદલે કેવળ સંગીત રહે છે.</p>
+                        `
+                    },
+                    {
+                        title: "૫. ઉપસંહાર: મંગલમય જીવનનો માર્ગ",
+                        content: `
+                            <p>પ્રવચનનો સાર એ છે કે બેસતા વર્ષના દિવસે "નમો" ની સાધનાનો શુભારંભ કરવો. જો આ દિવસે અહંકારને ત્યાગીને નમન થઈ જાય, તો આખા વર્ષનું મંગલ નિશ્ચિત છે.</p>
+                            <p>"નમો" ની સાધના માત્ર એક વર્ષને જ નહીં, પરંતુ સમગ્ર ભવને મંગલમય બનાવે છે અને તે અનંત મંગલની શરૂઆત બની જાય છે. આ સાધનાનો ઉદ્દેશ્ય આ પાંચ ગુણોને આત્મસાત કરીને જીવનને એવું મંગલમય બનાવવાનો છે કે તે અંતે મહાવીર સુધી પહોંચાડે.</p>
+                        `
+                    }
+                ]
+            },
+
+            // ===========================================
+            // HINDI CONTENT (हिन्दी)
+            // ===========================================
+            hi: {
+                htmlLang: "hi",
+                mainTitle: "श्री यशोरत्न विजयजी महाराजा का प्रवचन",
+                mainSubtitle: "नए साल का सही अर्थ और 'नमो' की साधना",
+                contactTitle: "अधिक जानकारी के लिए संपर्क करें:",
+                sections: [
+                    {
+                        title: "१. प्रस्तावना: नए साल की सच्ची नवीनता",
+                        content: `
+                            <p>प्रवचन की शुरुआत इस स्पष्टीकरण से होती है कि नए साल का सही अर्थ कैलेंडर के पन्ने पलटना नहीं है, बल्कि जीवन में वास्तविक परिवर्तन लाना है। यह "नवीनता" पुरानी आदतों को दोहराने के लिए नहीं, बल्कि आध्यात्मिक परिवर्तन का दिन है।</p>
+                            <p>इस परिवर्तन का आधार 'स्वयं' को केंद्र से हटाकर 'परमात्मा' को स्थापित करना है। जीवन की सबसे बड़ी गलती 'स्वयं' को केंद्र में रखना और परमात्मा को परिधि पर रखना है। नए साल का संकल्प इसी क्रम को उलटना है।</p>
+                            <p>सच्ची नवीनता तब आती है जब अज्ञान पिघल जाता है और व्यक्ति "अरिहंत की आँखों से दुनिया को पहचानता है।" इसका अर्थ है अपने पूर्वाग्रहों, कल्पनाओं और विचारों को त्यागकर परमात्मा की दृष्टि से दुनिया का मूल्यांकन करना।</p>
+                        `
+                    },
+                    {
+                        title: "२. सर्वश्रेष्ठ मुहूर्त: साधना का प्रारंभ",
+                        content: `
+                            <p>जीवन बदलने, साधना शुरू करने और ऊर्ध्वगति प्राप्त करने के लिए सबसे अच्छा समय कौन सा है? शास्त्रकारों के अनुसार, पूरे वर्ष में आने वाले सभी मुहूर्तों में सबसे श्रेष्ठ मुहूर्त "आपका वर्तमान" है।</p>
+                            <p>जिस क्षण साधक साधना करने का दृढ़ निश्चय करता है, वही क्षण सर्वश्रेष्ठ है। इतिहास में ऐसा कोई मुहूर्त, नक्षत्र या राशि नहीं है, जिसमें दृढ़ निश्चय करके साधना करने वाले अनंत आत्माओं ने मोक्ष प्राप्त न किया हो। इसलिए, नए साल का यह दिन, जो हमारा वर्तमान क्षण है, अपने परमात्म स्वरूप से मिलने के लिए सर्वश्रेष्ठ मुहूर्त है।</p>
+                        `
+                    },
+                    {
+                        title: "३. केंद्रीय साधना: 'नमो'",
+                        content: `
+                            <p>नए साल के दिन, सद्गुरु के मुख से पूरे वर्ष के लिए एक केंद्रीय साधना दी गई है, और वह है "नमो"। यह साधना केवल सुनने के लिए नहीं है, बल्कि जीवन के हर पहलू में इसे जीने के लिए है। खाते, पीते, सोते, जागते - हर गतिविधि और विचार में "नमो" का भाव जीवित रखना है।</p>
+                            <p>"नमो" मंत्र जीवन की विभिन्न नकारात्मक प्रवृत्तियों का समाधान है:</p>
+                            <ul>
+                                <li><strong>अहंकार:</strong> जब "मैं कुछ हूँ" का भाव जागे, तो "नमो" कहना है।</li>
+                                <li><strong>द्वेष:</strong> जब दूसरों के प्रति क्रोध, द्वेष या आवेश उत्पन्न हो, तो इस सूत्र का स्मरण करना है।</li>
+                                <li><strong>मोह:</strong> जब आसक्ति, आकर्षण या आडंबर घेर ले, तो मोह के पहलुओं को झटकने के लिए "नमो" का प्रयोग करना है।</li>
+                                <li><strong>चंचलता:</strong> जब भावनाओं का उतार-चढ़ाव जीवन में उथल-पुथल मचाए, तो स्थिर परम तत्व का आश्रय लेने के लिए "नमो" की साधना है।</li>
+                            </ul>
+                        `
+                    },
+                    {
+                        title: "४. 'नमो' के पाँच गहन अर्थ",
+                        content: `
+                            <p>"नमो" शब्द केवल नमन नहीं है, बल्कि यह पाँच गहन भावों का प्रतीक है। इन पाँच अर्थों को जीवन में उतारने से संपूर्ण मंगल की प्राप्ति होती है।</p>
+                        `
+                    },
+                    {
+                        title: "४.१. भक्ति (Devotion)",
+                        card: true,
+                        content: `
+                            <p><strong>अर्थ: 'स्व' का संपूर्ण विसर्जन।</strong></p>
+                            <p>"अब मैं नहीं हूँ, अब केवल परमात्मा हैं।" अपनी शून्यता में परमात्मा के पदार्पण का नाम ही भक्ति है। इस भाव के साथ, हर व्यक्ति में - चाहे वह ग्राहक हो या परिवार का सदस्य - परमात्मा का ही दर्शन होता है।</p>
+                        `
+                    },
+                    {
+                        title: "४.२. समर्पण (Surrender)",
+                        card: true,
+                        content: `
+                            <p><strong>अर्थ: सद्गुरु के प्रति पूर्ण शरणागति।</strong></p>
+                            <p>इसका अर्थ है सद्गुरु के चरणों में अपना जीवन सौंप देना। अपने निर्णयों और इच्छाओं के बजाय, सद्गुरु के आदेश के अनुसार जीवन जीने का संकल्प। यह आत्म-अर्पण का भाव है।</p>
+                        `
+                    },
+                    {
+                        title: "४.३. मैत्री (Friendship)",
+                        card: true,
+                        content: `
+                            <p><strong>अर्थ: सभी जीवों के प्रति निःस्वार्थ स्नेह।</strong></p>
+                            <p>बिना किसी विवाद, विकल्प या राय के हर जीव में मौजूद परमात्मा तत्व को स्वीकार करना। रिश्ते स्वार्थ या कामना पर आधारित नहीं रहते, बल्कि केवल शुद्ध स्नेह पर आधारित हो जाते हैं।</p>
+                        `
+                    },
+                    {
+                        title: "४.४. तृप्ति (Contentment)",
+                        card: true,
+                        content: `
+                            <p><strong>अर्थ: पूर्ण संतोष और प्रसन्नता।</strong></p>
+                            <p>"मैं जैसा हूँ, उसमें प्रसन्न हूँ। जैसी परिस्थितियों में हूँ, उसमें प्रसन्न हूँ।" अपनी स्थिति, रिश्तों या माहौल के प्रति कोई विरोध न होना ही तृप्ति है।</p>
+                        `
+                    },
+                    {
+                        title: "४.५. सर्व-स्वीकार (Universal Acceptance)",
+                        card: true,
+                        content: `
+                            <p><strong>अर्थ: हर स्थिति की पूर्ण स्वीकृति।</strong></p>
+                            <p>जब हम किसी के विपक्ष में नहीं होते, तो कोई भी हमारे विपक्ष में नहीं हो सकता। इस स्वीकृति भाव से जीवन में विवाद के बजाय केवल संगीत रहता है।</p>
+                        `
+                    },
+                    {
+                        title: "५. उपसंहार: मंगलमय जीवन का मार्ग",
+                        content: `
+                            <p>प्रवचन का सार यह है कि नए साल के दिन "नमो" की साधना का शुभारंभ करना चाहिए। यदि इस दिन अहंकार को त्याग कर नमन हो जाए, तो पूरे वर्ष का मंगल निश्चित है।</p>
+                            <p>"नमो" की साधना केवल एक वर्ष को ही नहीं, बल्कि संपूर्ण भव को मंगलमय बनाती है और यह अनंत मंगल की शुरुआत बन जाती है। इस साधना का उद्देश्य इन पाँच गुणों को आत्मसात करके जीवन को इतना मंगलमय बनाना है कि वह अंततः महावीर तक पहुंचा दे।</p>
+                        `
+                    }
+                ]
+            },
+
+            // ===========================================
+            // ENGLISH CONTENT (English)
+            // ===========================================
+            en: {
+                htmlLang: "en",
+                mainTitle: "Discourse by Shri Yashoratna Vijayji Maharaj",
+                mainSubtitle: "The True Meaning of the New Year and the Sadhana of 'Namo'",
+                contactTitle: "For more information, contact:",
+                sections: [
+                    {
+                        title: "1. Introduction: The True Novelty of the New Year",
+                        content: `
+                            <p>The discourse begins with the clarification that the true meaning of the New Year is not about turning a calendar page, but about bringing real transformation into life. This "novelty" is not for the repetition of old habits, but a day for spiritual transformation.</p>
+                            <p>The foundation of this change is to remove the 'self' from the center and establish the 'Parmatma' (Supreme Soul). The biggest mistake in life is keeping the 'self' at the center and the Parmatma on the periphery. The resolution for the New Year is to reverse this order.</p>
+                            <p>True novelty comes when ignorance dissolves and one "recognizes the world through the eyes of the Arihant." This means abandoning one's own prejudices, imaginations, and opinions and evaluating the world from the perspective of the Parmatma.</p>
+                        `
+                    },
+                    {
+                        title: "2. The Best Muhurt: Starting the Sadhana",
+                        content: `
+                            <p>What is the best time to change life, start sadhana (spiritual practice), and achieve upward mobility? According to the scriptures, the best 'Muhurt' (auspicious time) among all the timings of the year is "your present moment."</p>
+                            <p>The moment the seeker makes a firm decision to practice sadhana is the best moment. There is no muhurt, nakshatra (constellation), or rashi (zodiac sign) in history in which innumerable souls, having decided to practice, did not attain liberation (Moksha). Therefore, this New Year's Day, which is our present moment, is the best muhurt to merge with our own divine self.</p>
+                        `
+                    },
+                    {
+                        title: "3. The Core Sadhana: 'Namo'",
+                        content: `
+                            <p>On New Year's Day, a central sadhana for the entire year has been given from the mouth of the Sadguru (True Master), and that is "Namo". This practice is not just to be heard, but to be lived in every aspect of life. Eating, drinking, sleeping, waking—the feeling of "Namo" is to be kept alive in every activity and thought.</p>
+                            <p>The "Namo" mantra is the solution to various negative tendencies in life:</p>
+                            <ul>
+                                <li><strong>Ego:</strong> When the feeling "I am something" arises, one must say "Namo".</li>
+                                <li><strong>Aversion (Dvesha):</strong> When anger, aversion, or agitation towards others arises, one must remember this formula.</li>
+                                <li><strong>Attachment (Moha):</strong> When attachment, attraction, or pageantry takes over, "Namo" is to be used to shake off the facets of attachment.</li>
+                                <li><strong>Restlessness:</strong> When emotional turmoil brings ups and downs in life, the sadhana of "Namo" is to take refuge in the stable, supreme element.</li>
+                            </ul>
+                        `
+                    },
+                    {
+                        title: "4. The Five Profound Meanings of 'Namo'",
+                        content: `
+                            <p>The word "Namo" is not just a bow; it is a symbol of five profound emotions. By internalizing these five meanings, one can achieve complete auspiciousness.</p>
+                        `
+                    },
+                    {
+                        title: "4.1. Bhakti (Devotion)",
+                        card: true,
+                        content: `
+                            <p><strong>Meaning: The complete dissolution of 'self'.</strong></p>
+                            <p>"Now I am not, now there is only Parmatma." Bhakti is the name for the arrival of Parmatma into one's own emptiness. With this feeling, one sees only the Parmatma in every person—be it a customer or a family member.</p>
+                        `
+                    },
+                    {
+                        title: "4.2. Samarpan (Surrender)",
+                        card: true,
+                        content: `
+                            <p><strong>Meaning: Complete surrender to the Sadguru.</strong></p>
+                            <p>This means handing over one's life to the feet of the Sadguru. It is a resolve to live life according to the Sadguru's command, instead of one's own decisions and desires. It is the spirit of self-offering.</p>
+                        `
+                    },
+                    {
+                        title: "4.3. Maitri (Friendship)",
+                        card: true,
+                        content: `
+                            <p><strong>Meaning: Selfless love for all beings.</strong></p>
+                            <p>It is the acceptance of the Parmatma element within every living being, without any dispute, option, or opinion. Relationships are no longer based on selfishness or desire, but solely on pure, selfless love.</p>
+                        `
+                    },
+                    {
+                        title: "4.4. Trupti (Contentment)",
+                        card: true,
+                        content: `
+                            <p><strong>Meaning: Complete satisfaction and contentment.</strong></p>
+                            <p>"I am happy with who I am. I am happy in the circumstances I am in." Trupti is having no opposition to one's situation, relationships, or environment.</p>
+                        `
+                    },
+                    {
+                        title: "4.5. Sarva-Sweekar (Universal Acceptance)",
+                        card: true,
+                        content: `
+                            <p><strong>Meaning: The complete acceptance of every situation.</strong></p>
+                            <p>When we are not in opposition to anyone, no one can be in opposition to us. With this feeling of acceptance, there is no discord in life, only music.</p>
+                        `
+                    },
+                    {
+                        title: "5. Conclusion: The Path to an Auspicious Life",
+                        content: `
+                            <p>The essence of the discourse is to begin the sadhana of "Namo" on New Year's Day. If one can bow down by abandoning the ego on this day, the auspiciousness of the entire year is guaranteed.</p>
+                            <p>The sadhana of "Namo" makes not just one year, but the entire existence auspicious, and it becomes the beginning of infinite auspiciousness. The purpose of this sadhana is to internalize these five-fold virtues and make life so auspicious that it ultimately leads to the state of Mahavir.</p>
+                        `
+                    }
+                ]
+            }
+        };
+
+        // Get elements
+        const contentContainer = document.getElementById('content-container');
+        const mainTitle = document.getElementById('main-title');
+        const mainSubtitle = document.getElementById('main-subtitle');
+        const contactTitle = document.getElementById('contact-title');
+        const langButtons = document.querySelectorAll('.lang-btn');
+        const htmlTag = document.documentElement;
+
+        /**
+         * Renders the content for the selected language
+         * @param {string} lang - The language code ('gu', 'hi', 'en')
+         */
+        function changeLanguage(lang) {
+            // Get data for the selected language
+            const data = contentData[lang];
+
+            if (!data) {
+                console.error("Language data not found:", lang);
+                return;
+            }
+
+            // Update main titles and HTML lang attribute
+            htmlTag.lang = data.htmlLang;
+            mainTitle.textContent = data.mainTitle;
+            mainSubtitle.textContent = data.mainSubtitle;
+            contactTitle.textContent = data.contactTitle;
+
+            // Build content HTML
+            let contentHTML = '';
+            data.sections.forEach(section => {
+                // Use different styling for the 5 'Namo' points
+                if (section.card) {
+                    contentHTML += `
+                        <article class="bg-indigo-50 border-l-4 border-indigo-500 rounded-r-lg p-5 shadow-sm">
+                            <h3 class="text-xl font-bold text-indigo-800 mb-3">${section.title}</h3>
+                            <div class="content-body text-gray-700">
+                                ${section.content}
+                            </div>
+                        </article>
+                    `;
+                } else {
+                    contentHTML += `
+                        <article class="bg-white shadow-xl rounded-2xl p-6">
+                            <h2 class="text-2xl font-bold text-gray-800 mb-4 pb-2 border-b-2 border-indigo-200">${section.title}</h2>
+                            <div class="content-body text-gray-700">
+                                ${section.content}
+                            </div>
+                        </article>
+                    `;
+                }
+            });
+
+            // Inject HTML into the container
+            contentContainer.innerHTML = contentHTML;
+
+            // Update button styles
+            langButtons.forEach(btn => {
+                if (btn.id === `btn-${lang}`) {
+                    // Active button
+                    btn.classList.add('bg-indigo-600', 'text-white');
+                    btn.classList.remove('bg-white', 'text-indigo-600', 'border', 'border-indigo-200', 'hover:bg-indigo-50');
+                } else {
+                    // Inactive buttons
+                    btn.classList.remove('bg-indigo-600', 'text-white');
+                    btn.classList.add('bg-white', 'text-indigo-600', 'border', 'border-indigo-200', 'hover:bg-indigo-50');
+                }
+            });
+        }
+
+        // Initial load
+        document.addEventListener('DOMContentLoaded', () => {
+            // Load Gujarati by default
+            changeLanguage('gu');
+        });
+    </script>
+
+</body>
+</html>

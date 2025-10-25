@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>શાશ્વત નૂતનતાનો માર્ગ</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Google Font (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Sans+Gujarati:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Apply fonts for multilingual support */
+        body {
+            /* Default to Inter */
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        /* Specific font for Gujarati */
+        :lang(gu) {
+            font-family: 'Noto Sans Gujarati', 'Inter', sans-serif;
+        }
+        /* Specific font for Hindi */
+        :lang(hi) {
+            font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+        }
+        /* Style for the active language button */
+        .lang-btn.active {
+            background-color: #ea580c; /* orange-600 */
+            color: white;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .lang-btn {
+            background-color: #fed7aa; /* orange-200 */
+            color: #9a3412; /* orange-900 */
+        }
+    </style>
+</head>
+<body class="bg-orange-50">
+
+    <!-- Main container, centered and mobile-first -->
+    <div class="max-w-md mx-auto p-4 md:p-6 min-h-screen">
+        
+        <!-- Header Section -->
+        <header class="text-center mb-6">
+            <h1 class="text-3xl font-bold text-orange-800" data-lang-key="mainTitle">
+                શ્રી લબ્ધીવલ્લભ વિજયજી મહારાજાનું દર્શન
+            </h1>
+            <p class="text-xl text-orange-600 mt-1" data-lang-key="subTitle">
+                શાશ્વત નૂતનતાનો માર્ગ
+            </p>
+        </header>
+
+        <!-- Language Switcher -->
+        <nav class="flex justify-center space-x-2 mb-8 sticky top-2 z-10 p-2 bg-orange-50/80 backdrop-blur-sm rounded-full">
+            <button id="btn-gu" class="lang-btn active px-4 py-2 rounded-full text-sm font-medium transition-all duration-300" data-lang="gu" data-lang-key="langBtnGu">
+                ગુજરાતી
+            </button>
+            <button id="btn-hi" class="lang-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300" data-lang="hi" data-lang-key="langBtnHi">
+                हिन्दी
+            </button>
+            <button id="btn-en" class="lang-btn px-4 py-2 rounded-full text-sm font-medium transition-all duration-300" data-lang="en" data-lang-key="langBtnEn">
+                English
+            </button>
+        </nav>
+
+        <!-- Infographic Content Cards -->
+        <main>
+            <!-- Card 1: The Core Concept of Newness -->
+            <section class="bg-white rounded-lg shadow-lg p-6 mb-6 border-l-4 border-orange-400">
+                <div class="flex items-center mb-3">
+                    <!-- Icon: Sparkle/Newness -->
+                    <svg class="w-10 h-10 text-orange-500 mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-6.857 2.286L12 21l-2.286-6.857L3 12l6.857-2.286L12 3z"></path></svg>
+                    <h2 class="text-2xl font-bold text-orange-700" data-lang-key="card1Title">
+                        નૂતનતાનો સાચો અર્થ
+                    </h2>
+                </div>
+                <p class="text-gray-700" data-lang-key="card1Body">
+                    ભૌતિક નવીનતા (નવું ઘર, કાર) સમય જતાં જૂની થઈ જાય છે. સાચી નૂતનતા શાશ્વત છે, જે ક્યારેય જૂની થતી નથી. આ શાશ્વત તત્વ કેવળ પરમાત્મા છે.
+                </p>
+            </section>
+
+            <!-- Card 2: The Path -->
+            <section class="bg-white rounded-lg shadow-lg p-6 mb-6 border-l-4 border-blue-400">
+                <div class="flex items-center mb-3">
+                    <!-- Icon: Path/Direction -->
+                    <svg class="w-10 h-10 text-blue-500 mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7"></path></svg>
+                    <h2 class="text-2xl font-bold text-blue-700" data-lang-key="card2Title">
+                        શાશ્વત નૂતનતાનો માર્ગ
+                    </h2>
+                </div>
+                <p class="text-gray-700 mb-4" data-lang-key="card2Body">
+                    પરમાત્મા સાથે જોડાવાથી જ સાચી નૂતનતા મળે છે. આ જોડાણ માટે ૩ પ્રાર્થનાઓ છે:
+                </p>
+                <!-- Sub-cards for 3 Prayers -->
+                <div class="space-y-4 mt-4">
+                    <!-- Prayer 1: Purity -->
+                    <div class="bg-blue-50 p-4 rounded-lg border border-blue-200">
+                        <h3 class="font-bold text-lg text-blue-800" data-lang-key="prayer1Title">૧. નિર્મળતા (Purity)</h3>
+                        <p class="text-gray-700 text-sm" data-lang-key="prayer1Body">પાપ પ્રત્યે સંવેદનશીલતા. નાનું પાપ પણ હૃદયને વ્યથિત કરે. સર્વ જોડાણોથી મુક્ત થવાની શક્તિ.</p>
+                    </div>
+                    <!-- Prayer 2: Devotion -->
+                    <div class="bg-pink-50 p-4 rounded-lg border border-pink-200">
+                        <h3 class="font-bold text-lg text-pink-800" data-lang-key="prayer2Title">૨. નેહ (Devotion)</h3>
+                        <p class="text-gray-700 text-sm" data-lang-key="prayer2Body">પરમાત્મા પ્રત્યે અનન્ય પ્રેમ. જ્યારે દુનિયાના જોડાણ તૂટે, ત્યારે એકમાત્ર સહારો પ્રભુ બને.</p>
+                    </div>
+                    <!-- Prayer 3: Equanimity -->
+                    <div class="bg-purple-50 p-4 rounded-lg border border-purple-200">
+                        <h3 class="font-bold text-lg text-purple-800" data-lang-key="prayer3Title">૩. નિર્વિકલ્પતા (Equanimity)</h3>
+                        <p class="text-gray-700 text-sm" data-lang-key="prayer3Body">અંતિમ અવસ્થા. કોઈ વિકલ્પ, અભિપ્રાય કે વિચાર નહીં. 'હું' અને 'તું' નો ભેદ મટી જાય. માત્ર શુદ્ધ ચેતના.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card 3: The 3 Principles -->
+            <section class="bg-white rounded-lg shadow-lg p-6 mb-6 border-l-4 border-green-400">
+                <div class="flex items-center mb-3">
+                    <!-- Icon: List/Checklist -->
+                    <svg class="w-10 h-10 text-green-500 mr-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
+                    <h2 class="text-2xl font-bold text-green-700" data-lang-key="principlesTitle">
+                        નિર્વિકલ્પતા પ્રાપ્ત કરવાના ૩ સિદ્ધાંતો
+                    </h2>
+                </div>
+                <!-- Sub-cards for 3 Principles -->
+                <div class="space-y-5 mt-4">
+                    <!-- Principle 1 -->
+                    <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+                        <h3 class="font-bold text-lg text-green-800" data-lang-key="principle1Title">૧. જે થાય છે તે બધું જ બરાબર છે.</h3>
+                        <p class="text-gray-700" data-lang-key="principle1Body">ઘટનાને 'સારી' કે 'ખરાબ' ન ગણો. 'બરાબર છે' માનવાથી સમતા આવે છે. આ છે <strong>'અકર્તા ભાવ'</strong>.</p>
+                    </div>
+                    <!-- Principle 2 -->
+                    <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+                        <h3 class="font-bold text-lg text-green-800" data-lang-key="principle2Title">૨. આપણે કશું જ કરી શકતા નથી, માત્ર જાણી શકીએ છીએ.</h3>
+                        <p class="text-gray-700" data-lang-key="principle2Body">આપણે 'કર્તા' નથી, માત્ર 'જ્ઞાતા-દ્રષ્ટા' છીએ. આ સમજ અહંકારનો ત્યાગ કરાવે છે. આ છે <strong>'જ્ઞાતા-દ્રષ્ટા ભાવ'</strong>.</p>
+                    </div>
+                    <!-- Principle 3 -->
+                    <div class="bg-green-50 p-4 rounded-lg border border-green-200">
+                        <h3 class="font-bold text-lg text-green-800" data-lang-key="principle3Title">૩. કારણ વગર આનંદમાં રહેવું.</h3>
+                        <p class="text-gray-700" data-lang-key="principle3Body">સાચો આનંદ આંતરિક છે, બાહ્ય કારણો પર આધારિત નથી. આ છે <strong>'સાક્ષી ભાવ'</strong>.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card 4: Summary Table -->
+            <section class="bg-white rounded-lg shadow-lg p-6 mb-6">
+                <h2 class="text-2xl font-bold text-gray-800 text-center mb-4" data-lang-key="summaryTitle">
+                    સાધનાનો સાર
+                </h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="bg-gray-100">
+                                <th class="p-3 font-medium text-gray-700" data-lang-key="summaryCol1">સિદ્ધાંત (Principle)</th>
+                                <th class="p-3 font-medium text-gray-700" data-lang-key="summaryCol2">અભ્યાસ (Practice)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b">
+                                <td class="p-3" data-lang-key="summaryRow1Principle">જે થાય છે તે બરાબર છે.</td>
+                                <td class="p-3 font-medium text-green-700" data-lang-key="summaryRow1Practice">અકર્તા ભાવ (Non-doership)</td>
+                            </tr>
+                            <tr class="border-b">
+                                <td class="p-3" data-lang-key="summaryRow2Principle">આપણે માત્ર જાણી શકીએ છીએ.</td>
+                                <td class="p-3 font-medium text-green-700" data-lang-key="summaryRow2Practice">જ્ઞાતા-દ્રષ્ટા ભાવ (Knower-Seer)</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3" data-lang-key="summaryRow3Principle">કારણ વગર આનંદમાં રહો.</td>
+                                <td class="p-3 font-medium text-green-700" data-lang-key="summaryRow3Practice">સાક્ષી ભાવ (Witness)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-10 mb-6 text-orange-700">
+            <p class="font-medium" data-lang-key="footerName">મનીષ વી. શાહ</p>
+            <p class="text-sm" data-lang-key="footerContact">વોટ્સએપ: 94299 26447 (વડોદરા)</p>
+        </footer>
+
+    </div>
+
+    <script>
+        // Content object for all three languages
+        const content = {
+            gu: {
+                mainTitle: "શ્રી લબ્ધીવલ્લભ વિજયજી મહારાજાનું દર્શન",
+                subTitle: "શાશ્વત નૂતનતાનો માર્ગ",
+                langBtnGu: "ગુજરાતી",
+                langBtnHi: "हिन्दी",
+                langBtnEn: "English",
+                card1Title: "નૂતનતાનો સાચો અર્થ",
+                card1Body: "ભૌતિક નવીનતા (નવું ઘર, કાર) સમય જતાં જૂની થઈ જાય છે. સાચી નૂતનતા શાશ્વત છે, જે ક્યારેય જૂની થતી નથી. આ શાશ્વત તત્વ કેવળ પરમાત્મા છે.",
+                card2Title: "શાશ્વત નૂતનતાનો માર્ગ",
+                card2Body: "પરમાત્મા સાથે જોડાવાથી જ સાચી નૂતનતા મળે છે. આ જોડાણ માટે ૩ પ્રાર્થનાઓ છે:",
+                prayer1Title: "૧. નિર્મળતા (Purity)",
+                prayer1Body: "પાપ પ્રત્યે સંવેદનશીલતા. નાનું પાપ પણ હૃદયને વ્યથિત કરે. સર્વ જોડાણોથી મુક્ત થવાની શક્તિ.",
+                prayer2Title: "૨. નેહ (Devotion)",
+                prayer2Body: "પરમાત્મા પ્રત્યે અનન્ય પ્રેમ. જ્યારે દુનિયાના જોડાણ તૂટે, ત્યારે એકમાત્ર સહારો પ્રભુ બને.",
+                prayer3Title: "૩. નિર્વિકલ્પતા (Equanimity)",
+                prayer3Body: "અંતિમ અવસ્થા. કોઈ વિકલ્પ, અભિપ્રાય કે વિચાર નહીં. 'હું' અને 'તું' નો ભેદ મટી જાય. માત્ર શુદ્ધ ચેતના.",
+                principlesTitle: "નિર્વિકલ્પતા પ્રાપ્ત કરવાના ૩ સિદ્ધાંતો",
+                principle1Title: "૧. જે થાય છે તે બધું જ બરાબર છે.",
+                principle1Body: "ઘટનાને 'સારી' કે 'ખરાબ' ન ગણો. 'બરાબર છે' માનવાથી સમતા આવે છે. આ છે <strong>'અકર્તા ભાવ'</strong>.",
+                principle2Title: "૨. આપણે કશું જ કરી શકતા નથી, માત્ર જાણી શકીએ છીએ.",
+                principle2Body: "આપણે 'કર્તા' નથી, માત્ર 'જ્ઞાતા-દ્રષ્ટા' છીએ. આ સમજ અહંકારનો ત્યાગ કરાવે છે. આ છે <strong>'જ્ઞાતા-દ્રષ્ટા ભાવ'</strong>.",
+                principle3Title: "૩. કારણ વગર આનંદમાં રહેવું.",
+                principle3Body: "સાચો આનંદ આંતરિક છે, બાહ્ય કારણો પર આધારિત નથી. આ છે <strong>'સાક્ષી ભાવ'</strong>.",
+                summaryTitle: "સાધનાનો સાર",
+                summaryCol1: "સિદ્ધાંત (Principle)",
+                summaryCol2: "અભ્યાસ (Practice)",
+                summaryRow1Principle: "જે થાય છે તે બરાબર છે.",
+                summaryRow1Practice: "અકર્તા ભાવ (Non-doership)",
+                summaryRow2Principle: "આપણે માત્ર જાણી શકીએ છીએ.",
+                summaryRow2Practice: "જ્ઞાતા-દ્રષ્ટા ભાવ (Knower-Seer)",
+                summaryRow3Principle: "કારણ વગર આનંદમાં રહો.",
+                summaryRow3Practice: "સાક્ષી ભાવ (Witness)",
+                footerName: "મનીષ વી. શાહ",
+                footerContact: "વોટ્સએપ: 94299 26447 (વડોદરા)"
+            },
+            hi: {
+                mainTitle: "श्री लब्धिवल्लभ विजयजी महाराजा का दर्शन",
+                subTitle: "शाश्वत नूतनता का मार्ग",
+                langBtnGu: "ગુજરાતી",
+                langBtnHi: "हिन्दी",
+                langBtnEn: "English",
+                card1Title: "नूतनता का सच्चा अर्थ",
+                card1Body: "भौतिक नवीनता (नया घर, कार) समय के साथ पुरानी हो जाती है। सच्ची नूतनता शाश्वत है, जो कभी पुरानी नहीं होती। यह शाश्वत तत्व केवल परमात्मा है।",
+                card2Title: "शाश्वत नूतनता का मार्ग",
+                card2Body: "परमात्मा से जुड़ने से ही सच्ची नूतनता मिलती है। इस जुड़ाव के लिए ३ प्रार्थनाएँ हैं:",
+                prayer1Title: "१. निर्मलता (Purity)",
+                prayer1Body: "पाप के प्रति संवेदनशीलता। छोटा सा पाप भी हृदय को व्यथित कर दे। सभी जुड़ावों से मुक्त होने की शक्ति।",
+                prayer2Title: "२. नेह (Devotion)",
+                prayer2Body: "परमात्मा के प्रति अनन्य प्रेम। जब दुनिया के जुड़ाव टूटें, तो एकमात्र सहारा प्रभु बनें।",
+                prayer3Title: "३. निर्विकल्पता (Equanimity)",
+                prayer3Body: "अंतिम अवस्था। कोई विकल्प, राय या विचार नहीं। 'मैं' और 'तुम' का भेद मिट जाए। केवल शुद्ध चेतना।",
+                principlesTitle: "निर्विकल्पता प्राप्त करने के ३ सिद्धांत",
+                principle1Title: "१. जो होता है, वह सब बराबर है।",
+                principle1Body: "घटना को 'अच्छा' या 'बुरा' न समझें। 'बराबर है' मानने से समता आती है। यह है <strong>'अकर्ता भाव'</strong>।" ,
+                principle2Title: "२. हम कुछ नहीं कर सकते, केवल जान सकते हैं।",
+                principle2Body: "हम 'कर्ता' नहीं, केवल 'ज्ञाता-द्रष्टा' हैं। यह समझ अहंकार का त्याग कराती है। यह है <strong>'ज्ञाતા-द्रષ્ટા ભાવ'</strong>।" ,
+                principle3Title: "३. बिना कारण आनंद में रहना।",
+                principle3Body: "सच्चा आनंद आंतरिक है, बाहरी कारणों पर निर्भर नहीं। यह है <strong>'साक्षी भाव'</strong>।" ,
+                summaryTitle: "साधना का सार",
+                summaryCol1: "सिद्धांत (Principle)",
+                summaryCol2: "अभ्यास (Practice)",
+                summaryRow1Principle: "जो होता है वह बराबर है।",
+                summaryRow1Practice: "अकर्ता भाव (Non-doership)",
+                summaryRow2Principle: "हम केवल जान सकते हैं।",
+                summaryRow2Practice: "ज्ञाता-द्रष्टा भाव (Knower-Seer)",
+                summaryRow3Principle: "बिना कारण आनंद में रहें।",
+                summaryRow3Practice: "साक्षी भाव (Witness)",
+                footerName: "मनीष वी. शाह",
+                footerContact: "व्हाट्सएप: 94299 26447 (वडोदरा)"
+            },
+            en: {
+                mainTitle: "The Vision of Shri Labdhivallabh Vijayji M.",
+                subTitle: "The Path to Eternal Newness",
+                langBtnGu: "ગુજરાતી",
+                langBtnHi: "हिन्दी",
+                langBtnEn: "English",
+                card1Title: "The True Meaning of Newness",
+                card1Body: "Material newness (a new house, car) fades and becomes old. True newness is eternal; it never ages. This eternal element is only the Divine (Paramatma).",
+                card2Title: "The Path to Eternal Newness",
+                card2Body: "True newness is attained only by connecting with the Divine. There are 3 prayers for this connection:",
+                prayer1Title: "1. Nirmalata (Purity)",
+                prayer1Body: "Sensitivity towards sin. Even a small sin should pain the heart. The strength to be free from all attachments.",
+                prayer2Title: "2. Neh (Devotion)",
+                prayer2Body: "Singular, intense love for the Divine. When worldly attachments break, the only refuge is the Divine.",
+                prayer3Title: "3. Nirvikalpata (Equanimity)",
+                prayer3Body: "The ultimate state. No options, no opinions, no thoughts. The distinction between 'I' and 'You' dissolves. Only pure consciousness.",
+                principlesTitle: "The 3 Principles to Achieve Equanimity",
+                principle1Title: "1. Whatever happens is right.",
+                principle1Body: "Don't label events as 'good' or 'bad'. Accepting it as 'right' brings equanimity. This is <strong>'Non-doership' (Akarta Bhav)</strong>.",
+                principle2Title: "2. We can do nothing, only know.",
+                principle2Body: "We are not the 'doer', only the 'knower-seer' (Jnata-Drashta). This understanding dissolves the ego. This is the <strong>'Knower-Seer Attitude'</strong>.",
+                principle3Title: "3. Be happy without reason.",
+                principle3Body: "True happiness is innate, not dependent on external causes. This is the <strong>'Witness Consciousness' (Sakshi Bhav)</strong>.",
+                summaryTitle: "The Essence of the Practice",
+                summaryCol1: "Principle",
+                summaryCol2: "Practice",
+                summaryRow1Principle: "Whatever happens is right.",
+                summaryRow1Practice: "Non-doership (Akarta Bhav)",
+                summaryRow2Principle: "We can only know.",
+                summaryRow2Practice: "Knower-Seer (Jnata-Drashta Bhav)",
+                summaryRow3Principle: "Be happy without reason.",
+                summaryRow3Practice: "Witness (Sakshi Bhav)",
+                footerName: "Manish V. Shah",
+                footerContact: "WhatsApp: 94299 26447 (Vadodara)"
+            }
+        };
+
+        // Function to change the language
+        function changeLanguage(lang) {
+            // Set the lang attribute on the <html> tag for CSS font selection
+            document.documentElement.lang = lang;
+
+            // Get all elements that have a data-lang-key
+            const elements = document.querySelectorAll('[data-lang-key]');
+            
+            elements.forEach(element => {
+                const key = element.dataset.langKey;
+                if (content[lang][key]) {
+                    // Use innerHTML to render the <strong> tags correctly
+                    element.innerHTML = content[lang][key];
+                }
+            });
+
+            // Update active button state
+            const buttons = document.querySelectorAll('.lang-btn');
+            buttons.forEach(btn => {
+                if (btn.dataset.lang === lang) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+        }
+
+        // Add event listeners to buttons
+        document.addEventListener('DOMContentLoaded', () => {
+            const buttons = document.querySelectorAll('.lang-btn');
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    changeLanguage(btn.dataset.lang);
+                });
+            });
+
+            // Load default language (Gujarati)
+            changeLanguage('gu');
+        });
+
+    </script>
+</body>
+</html>

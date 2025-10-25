@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>નમો સાધના | Sadhana of Namo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+Gujarati:wght@400;700&family=Noto+Sans+Devanagari:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Define fonts for different languages */
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        
+        /* Apply Noto Sans for Gujarati */
+        :lang(gu) body, :lang(gu) button, :lang(gu) h1, :lang(gu) h2, :lang(gu) p, :lang(gu) div {
+            font-family: 'Noto Sans Gujarati', 'Inter', sans-serif;
+        }
+        
+        /* Apply Noto Sans for Hindi */
+        :lang(hi) body, :lang(hi) button, :lang(hi) h1, :lang(hi) h2, :lang(hi) p, :lang(hi) div {
+            font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+        }
+        
+        /* Apply Inter for English */
+        :lang(en) body, :lang(en) button, :lang(en) h1, :lang(en) h2, :lang(en) p, :lang(en) div {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        /* Style for the active language button */
+        .lang-btn.active {
+            background-color: #1D4ED8; /* bg-blue-700 */
+            color: white;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <!-- Language Switcher Bar (Sticky) -->
+    <div id="lang-switcher" class="sticky top-0 z-50 bg-white shadow-lg py-3 px-2">
+        <div class="max-w-md mx-auto flex justify-center gap-2">
+            <button id="btn-gu" onclick="changeLanguage('gu')" class="lang-btn w-full px-4 py-2 text-sm font-medium border border-blue-700 text-blue-700 rounded-lg hover:bg-blue-100 transition-colors">
+                ગુજરાતી
+            </button>
+            <button id="btn-hi" onclick="changeLanguage('hi')" class="lang-btn w-full px-4 py-2 text-sm font-medium border border-blue-700 text-blue-700 rounded-lg hover:bg-blue-100 transition-colors">
+                हिन्दी
+            </button>
+            <button id="btn-en" onclick="changeLanguage('en')" class="lang-btn w-full px-4 py-2 text-sm font-medium border border-blue-700 text-blue-700 rounded-lg hover:bg-blue-100 transition-colors">
+                English
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Infographic Content -->
+    <div class="max-w-md mx-auto p-4 md:p-6 space-y-6">
+
+        <!-- Header -->
+        <header class="text-center space-y-2">
+            <h1 id="main-title" class="text-3xl font-bold text-blue-800"></h1>
+            <p id="sub-title" class_name="text-lg text-gray-600"></p>
+        </header>
+
+        <!-- Section 1: The New Year -->
+        <section class="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+            <div class="flex items-center gap-4">
+                <!-- Icon: Transformation -->
+                <svg class="w-12 h-12 text-teal-500 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+                </svg>
+                <div>
+                    <h2 id="sec1-title" class="text-xl font-bold text-teal-700"></h2>
+                    <p id="sec1-p1" class="text-gray-700 mt-1"></p>
+                </div>
+            </div>
+            <ul class="mt-4 space-y-2 text-gray-700 list-disc list-inside">
+                <li id="sec1-li1"></li>
+                <li id="sec1-li2"></li>
+                <li id="sec1-li3"></li>
+            </ul>
+        </section>
+
+        <!-- Section 2: The Right Moment -->
+        <section class="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
+            <div class="flex items-center gap-4">
+                <!-- Icon: Clock -->
+                <svg class="w-12 h-12 text-purple-500 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <div>
+                    <h2 id="sec2-title" class="text-xl font-bold text-purple-700"></h2>
+                    <p id="sec2-p1" class="text-gray-700 mt-1"></p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 3: The Core Sadhana -->
+        <section class="bg-blue-800 text-white p-6 rounded-xl shadow-lg">
+            <div class="text-center">
+                 <h2 id="sec3-title" class="text-xl font-bold"></h2>
+                 <p id="sec3-namo" class="text-6xl font-bold my-3 tracking-widest"></p>
+                 <p id="sec3-p1" class="text-blue-100"></p>
+            </div>
+        </section>
+
+        <!-- Section 4: 5 Meanings of "NAMO" -->
+        <div class="space-y-4">
+            <h2 id="sec4-title" class="text-2xl font-bold text-center text-gray-800"></h2>
+
+            <!-- Card 1: Bhakti -->
+            <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-blue-500">
+                <div class="flex items-center gap-4">
+                    <!-- Icon: Devotion -->
+                    <svg class="w-10 h-10 text-blue-500 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" />
+                    </svg>
+                    <div>
+                        <h3 id="card1-title" class="text-xl font-semibold text-blue-700"></h3>
+                        <p id="card1-p1" class="text-gray-600"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Samarpan -->
+            <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-green-500">
+                <div class="flex items-center gap-4">
+                    <!-- Icon: Surrender -->
+                    <svg class="w-10 h-10 text-green-500 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0012 15.75a7.488 7.488 0 00-5.982 2.975m11.963 0a9 9 0 10-11.963 0m11.963 0A8.966 8.966 0 0112 21a8.966 8.966 0 01-5.982-2.275M15 9.75a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    <div>
+                        <h3 id="card2-title" class="text-xl font-semibold text-green-700"></h3>
+                        <p id="card2-p1" class="text-gray-600"></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3: Maitri -->
+            <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-yellow-500">
+                <div class="flex items-center gap-4">
+                    <!-- Icon: Friendship -->
+                    <svg class="w-10 h-10 text-yellow-500 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m-4.682 2.72a3 3 0 01-4.682-2.72m4.682 2.72v.003M18.188 11.552a3 3 0 10-5.626 0M18 18.72a9.094 9.094 0 01-3.741-.479 3 3 0 01-4.682-2.72m-4.682 2.72a3 3 0 00-4.682-2.72m4.682 2.72v.003m-4.682-2.72a3 3 0 105.626 0M3.188 11.552a3 3 0 115.626 0" />
+                    </svg>
+                    <div>
+                        <h3 id="card3-title" class="text-xl font-semibold text-yellow-700"></h3>
+                        <p id="card3-p1" class="text-gray-600"></p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 4: Trupti -->
+            <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-orange-500">
+                <div class="flex items-center gap-4">
+                    <!-- Icon: Contentment -->
+                    <svg class="w-10 h-10 text-orange-500 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0 .414-.168.75-.375.75S9 10.164 9 9.75 9.168 9 9.375 9s.375.336.375.75zm5.25 0c0 .414-.168.75-.375.75s-.375-.336-.375-.75.168-.75.375-.75.375.336.375.75z" />
+                    </svg>
+                    <div>
+                        <h3 id="card4-title" class="text-xl font-semibold text-orange-700"></h3>
+                        <p id="card4-p1" class="text-gray-600"></p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Card 5: Sarva-svikar -->
+            <div class="bg-white p-5 rounded-xl shadow-lg border-l-4 border-red-500">
+                <div class="flex items-center gap-4">
+                    <!-- Icon: Acceptance -->
+                    <svg class="w-10 h-10 text-red-500 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" />
+                    </svg>
+                    <div>
+                        <h3 id="card5-title" class="text-xl font-semibold text-red-700"></h3>
+                        <p id="card5-p1" class="text-gray-600"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="text-center text-sm text-gray-600 mt-8 pt-4 border-t border-gray-300">
+            <p id="footer-name"></p>
+            <p id="footer-contact"></p>
+        </footer>
+
+    </div>
+
+    <script>
+        // Store all text content in a single object
+        const content = {
+            'gu': {
+                'main-title': 'નવા વર્ષનો સાચો અર્થ',
+                'sub-title': '"નમો" ની સાધના',
+                'sec1-title': 'નૂતનતા એટલે શું?',
+                'sec1-p1': 'નવું વર્ષ એ જૂની આદતોનું પુનરાવર્તન નથી, પરંતુ આધ્યાત્મિક પરિવર્તનનો દિવસ છે.',
+                'sec1-li1': 'અહંકારની સમાપ્તિ.',
+                'sec1-li2': 'અરિહંતની આંખોથી દુનિયાને જોવી.',
+                'sec1-li3': 'કેન્દ્રમાં "સ્વ" ને બદલે "પરમાત્મા" ને સ્થાપિત કરવા.',
+                'sec2-title': 'શ્રેષ્ઠ મુહૂર્ત કયું?',
+                'sec2-p1': 'સાધના શરૂ કરવા માટે શ્રેષ્ઠ મુહૂર્ત "તમારું વર્તમાન" છે. જે ક્ષણે તમે નિર્ણય કરો છો, તે જ ક્ષણ શ્રેષ્ઠ છે.',
+                'sec3-title': 'આખા વર્ષની એક સાધના',
+                'sec3-namo': 'નમો',
+                'sec3-p1': 'અહંકાર, દ્વેષ, મોહ અને ચંચળતાનો ઉકેલ.',
+                'sec4-title': '"નમો" ના ૫ ગહન અર્થ',
+                'card1-title': '૧. ભક્તિ (Devotion)',
+                'card1-p1': 'સ્વનું સંપૂર્ણ વિસર્જન. "હું નથી, હવે પરમાત્મા છે." દરેક જીવમાં પ્રભુ દર્શન.',
+                'card2-title': '૨. સમર્પણ (Surrender)',
+                'card2-p1': 'સદગુરુના ચરણે સંપૂર્ણ શરણાગતિ. પોતાના નિર્ણયોને બદલે ગુરુનો આદેશ.',
+                'card3-title': '૩. મૈત્રી (Friendship)',
+                'card3-p1': 'સર્વ જીવો પ્રત્યે અકારણ, નિસ્વાર્થ સ્નેહ. કોઈ વિવાદ કે અભિપ્રાય નહીં.',
+                'card4-title': '૪. તૃપ્તિ (Contentment)',
+                'card4-p1': 'સંપૂર્ણ સંતોષ. "હું જે છું, જેવો છું, તેમાં રાજી છું." પરિસ્થિતિનો સ્વીકાર.',
+                'card5-title': '૫. સર્વસ્વીકાર (Acceptance)',
+                'card5-p1': 'દરેક પરિસ્થિતિનો સંપૂર્ણ સ્વીકાર. "આપણે કોઈના વિપક્ષમાં નથી, તો કોઈ આપણી વિપક્ષમાં નથી."',
+                'footer-name': 'મનીષ વી. શાહ',
+                'footer-contact': 'વોટ્સએપ: 94299 26447 (વડોદરા)',
+            },
+            'hi': {
+                'main-title': 'नए साल का सही अर्थ',
+                'sub-title': '"नमो" की साधना',
+                'sec1-title': 'नवीनता क्या है?',
+                'sec1-p1': 'नया साल पुरानी आदतों को दोहराना नहीं, बल्कि आध्यात्मिक परिवर्तन का दिन है।',
+                'sec1-li1': 'अहंकार की समाप्ति।',
+                'sec1-li2': 'अरिहंत की आंखों से दुनिया को देखना।',
+                'sec1-li3': 'केंद्र में "स्वयं" के बजाय "परमात्मा" को स्थापित करना।',
+                'sec2-title': 'श्रेष्ठ मुहूर्त कौनसा है?',
+                'sec2-p1': 'साधना शुरू करने के लिए सबसे अच्छा मुहूर्त "आपका वर्तमान" है। जिस क्षण आप निर्णय लेते हैं, वही क्षण सर्वश्रेष्ठ है।',
+                'sec3-title': 'पूरे वर्ष की एक साधना',
+                'sec3-namo': 'नमो',
+                'sec3-p1': 'अहंकार, द्वेष, मोह और चंचलता का समाधान।',
+                'sec4-title': '"नमो" के ५ गहन अर्थ',
+                'card1-title': '१. भक्ति (Devotion)',
+                'card1-p1': 'स्वयं का पूर्ण विसर्जन। "मैं नहीं, अब परमात्मा हैं।" हर जीव में प्रभु दर्शन।',
+                'card2-title': '२. समर्पण (Surrender)',
+                'card2-p1': 'सद्गुरु के चरणों में पूर्ण शरणागति। अपने निर्णयों के बजाय गुरु का आदेश।',
+                'card3-title': '३. मैत्री (Friendship)',
+                'card3-p1': 'सभी जीवों के प्रति अकारण, निःस्वार्थ स्नेह। कोई विवाद या राय नहीं।',
+                'card4-title': '४. तृप्ति (Contentment)',
+                'card4-p1': 'पूर्ण संतोष। "मैं जैसा हूँ, जिस हाल में हूँ, उसमें राजी हूँ।" स्थिति की स्वीकृति।',
+                'card5-title': '५. सर्वस्वीकार (Acceptance)',
+                'card5-p1': 'हर स्थिति की पूर्ण स्वीकृति। "हम किसी के विपक्ष में नहीं हैं, तो कोई हमारे विपक्ष में नहीं है।"',
+                'footer-name': 'मनीष वी. शाह',
+                'footer-contact': 'व्हाट्सएप: 94299 26447 (वडोदरा)',
+            },
+            'en': {
+                'main-title': 'The True Meaning of the New Year',
+                'sub-title': 'The Sadhana of "Namo"',
+                'sec1-title': 'What is Newness?',
+                'sec1-p1': 'The New Year is not a repetition of old habits, but a day for spiritual transformation.',
+                'sec1-li1': 'The end of the ego.',
+                'sec1-li2': 'Seeing the world through the "eyes of the Arihant".',
+                'sec1-li3': 'Placing "Parmatma" (God) at the center instead of the "self".',
+                'sec2-title': 'What is the Best Moment?',
+                'sec2-p1': 'The best moment (Muhurt) to start your practice is "your present". The moment you decide is the best moment.',
+                'sec3-title': 'The One Practice for the Year',
+                'sec3-namo': 'NAMO',
+                'sec3-p1': 'The solution for Ego, Aversion, Attachment, and Restlessness.',
+                'sec4-title': 'The 5 Deep Meanings of "Namo"',
+                'card1-title': '1. Bhakti (Devotion)',
+                'card1-p1': 'Complete dissolution of the self. "I am not, now only God is." Seeing the divine in every being.',
+                'card2-title': '2. Samarpan (Surrender)',
+                'card2-p1': 'Complete surrender at the feet of the Sadguru. Living by the Guru\'s command, not one\'s own decisions.',
+                'card3-title': '3. Maitri (Friendship)',
+                'card3-p1': 'Unconditional, selfless love for all beings. No disputes or personal opinions.',
+                'card4-title': '4. Trupti (Contentment)',
+                'card4-p1': 'Complete satisfaction. "I am happy as I am, in whatever situation I am in." Acceptance of circumstances.',
+                'card5-title': '5. Sarva-svikar (Acceptance)',
+                'card5-p1': 'Total acceptance of every situation. "When we are not against anyone, no one can be against us."',
+                'footer-name': 'Manish V. Shah',
+                'footer-contact': 'WhatsApp: 94299 26447 (Vadodara)',
+            }
+        };
+
+        // Function to change the language
+        function changeLanguage(lang) {
+            // Set the lang attribute on the <html> tag for CSS
+            document.documentElement.lang = lang;
+
+            // Get the correct content object
+            const data = content[lang];
+            
+            // Update all elements with their new text
+            document.getElementById('main-title').innerText = data['main-title'];
+            document.getElementById('sub-title').innerText = data['sub-title'];
+            
+            document.getElementById('sec1-title').innerText = data['sec1-title'];
+            document.getElementById('sec1-p1').innerText = data['sec1-p1'];
+            document.getElementById('sec1-li1').innerText = data['sec1-li1'];
+            document.getElementById('sec1-li2').innerText = data['sec1-li2'];
+            document.getElementById('sec1-li3').innerText = data['sec1-li3'];
+
+            document.getElementById('sec2-title').innerText = data['sec2-title'];
+            document.getElementById('sec2-p1').innerText = data['sec2-p1'];
+            
+            document.getElementById('sec3-title').innerText = data['sec3-title'];
+            document.getElementById('sec3-namo').innerText = data['sec3-namo'];
+            document.getElementById('sec3-p1').innerText = data['sec3-p1'];
+            
+            document.getElementById('sec4-title').innerText = data['sec4-title'];
+
+            document.getElementById('card1-title').innerText = data['card1-title'];
+            document.getElementById('card1-p1').innerText = data['card1-p1'];
+            
+            document.getElementById('card2-title').innerText = data['card2-title'];
+            document.getElementById('card2-p1').innerText = data['card2-p1'];
+            
+            document.getElementById('card3-title').innerText = data['card3-title'];
+            document.getElementById('card3-p1').innerText = data['card3-p1'];
+            
+            document.getElementById('card4-title').innerText = data['card4-title'];
+            document.getElementById('card4-p1').innerText = data['card4-p1'];
+            
+            document.getElementById('card5-title').innerText = data['card5-title'];
+            document.getElementById('card5-p1').innerText = data['card5-p1'];
+
+            document.getElementById('footer-name').innerText = data['footer-name'];
+            document.getElementById('footer-contact').innerText = data['footer-contact'];
+
+            // Update active button state
+            const buttons = document.querySelectorAll('.lang-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.getElementById(`btn-${lang}`).classList.add('active');
+        }
+
+        // Set the default language on page load
+        window.addEventListener('DOMContentLoaded', () => {
+            changeLanguage('gu');
+        });
+    </script>
+
+</body>
+</html>

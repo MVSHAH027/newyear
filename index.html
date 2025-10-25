@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>હિતશિક્ષા - શ્રી સિદ્ધવડ, પાલીતાણા</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Inter, Noto Sans Gujarati, Noto Sans Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Apply fonts */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fdfaf6; /* Light cream background */
+        }
+        
+        /* Language-specific font overrides */
+        html[lang="gu"] body, html[lang="gu"] .font-lang {
+            font-family: 'Noto Sans Gujarati', 'Inter', sans-serif;
+        }
+        
+        html[lang="hi"] body, html[lang="hi"] .font-lang {
+            font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;
+        }
+
+        html[lang="en"] body, html[lang="en"] .font-lang {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Active language button style */
+        .lang-btn.active {
+            background-color: #c2410c; /* Orange-800 */
+            color: white;
+            font-weight: 600;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Video link button styling */
+        .video-link {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.2s ease;
+            background-color: #fff;
+            border: 1px solid #ddd;
+            color: #333;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        }
+        .video-link:hover {
+            background-color: #f9fafb;
+            border-color: #ccc;
+            box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+        }
+        .video-link svg {
+            margin-right: 0.5rem;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Main Container -->
+    <div class="max-w-3xl mx-auto p-4 md:p-6 space-y-6">
+
+        <!-- Header -->
+        <header class="text-center p-6 bg-white rounded-2xl shadow-lg border border-gray-200">
+            <h1 id="main-title" class="text-4xl md:text-5xl font-bold bg-gradient-to-r from-amber-600 to-orange-700 text-transparent bg-clip-text font-lang">
+                હિતશિક્ષા
+            </h1>
+            <p id="event-date" class="text-xl text-gray-700 mt-2 font-lang">
+                તા 22/10/2025
+            </p>
+            <p id="event-location" class="text-xl text-gray-700 font-medium font-lang">
+                સ્થળ :- શ્રી સિદ્ધવડ... પાલીતાણા
+            </p>
+        </header>
+
+        <!-- Language Selector -->
+        <nav class="sticky top-2 z-10 p-2 bg-white/90 backdrop-blur-md rounded-full shadow-md border border-gray-200">
+            <div class="flex justify-center gap-2">
+                <button id="btn-gu" class="lang-btn w-full py-2 px-4 rounded-full text-gray-700 transition-all duration-300 font-lang" onclick="changeLanguage('gu')">
+                    ગુજરાતી
+                </button>
+                <button id="btn-hi" class="lang-btn w-full py-2 px-4 rounded-full text-gray-700 transition-all duration-300 font-lang" onclick="changeLanguage('hi')">
+                    हिन्दी
+                </button>
+                <button id="btn-en" class="lang-btn w-full py-2 px-4 rounded-full text-gray-700 transition-all duration-300 font-lang" onclick="changeLanguage('en')">
+                    English
+                </button>
+            </div>
+        </nav>
+
+        <!-- Content Area -->
+        <main class="space-y-8">
+
+            <!-- Card 1: Shri Yashoratna Vijayji -->
+            <section class="bg-gradient-to-br from-indigo-50 to-purple-50 p-5 md:p-6 rounded-2xl shadow-lg border border-indigo-100">
+                <h2 id="yash-title" class="text-2xl md:text-3xl font-bold text-indigo-800 font-lang">
+                    પૂજ્ય પંન્યાસ ભગવંત... શ્રી યશરત્ન વિજયજી મહારાજા
+                </h2>
+                <div class="mt-4 space-y-4">
+                    <!-- Summary -->
+                    <div>
+                        <h3 id="yash-subtitle" class="text-lg font-semibold text-indigo-700 font-lang">
+                            મુખ્ય વિષય: નવા વર્ષનો સાચો અર્થ અને 'નમો' ની સાધના
+                        </h3>
+                        <p id="yash-desc" class="text-base text-gray-700 mt-1 font-lang">
+                            આ પ્રવચનમાં નવા વર્ષની સાચી નૂતનતા પર ભાર મૂકવામાં આવ્યો છે, જે આધ્યાત્મિક પરિવર્તનથી આવે છે. કેન્દ્રીય સાધના 'નમો' છે, જેના પાંચ ગહન અર્થો છે: ભક્તિ, સમર્પણ, મૈત્રી, તૃપ્તિ અને સર્વસ્વીકાર.
+                        </p>
+                    </div>
+
+                    <!-- Video Links -->
+                    <div>
+                        <h4 id="yash-video-title" class="text-md font-semibold text-gray-800 mb-3 font-lang">વિડિઓ સારાંશ (Video Summary)</h4>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://youtu.be/FgQ6E1W1nOo" target="_blank" class="video-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" /></svg>
+                                <span class="font-lang" data-lang-key="video-gu">ગુજરાતી</span>
+                            </a>
+                            <a href="https://youtu.be/9Uj426CWPtw" target="_blank" class="video-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" /></svg>
+                                <span class="font-lang" data-lang-key="video-hi">हिन्दी</span>
+                            </a>
+                            <a href="https://youtu.be/tU3wr2aA77Q" target="_blank" class="video-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" /></svg>
+                                <span class="font-lang" data-lang-key="video-en">English</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Other Links -->
+                    <div>
+                        <h4 id="yash-links-title" class="text-md font-semibold text-gray-800 mb-3 mt-4 font-lang">વધુ માહિતી (More Info)</h4>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="yash-info.html" target="_blank" class="video-link">
+                                <span class="font-lang" data-lang-key="yash-info">વિગતવાર સારાંશ</span>
+                            </a>
+                            <a href="yash-info-graph.html" target="_blank" class="video-link">
+                                <span class="font-lang" data-lang-key="yash-graph">'નમો' સાધના (ગ્રાફ)</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Card 2: Shri Labdhivallabh Vijayji -->
+            <section class="bg-gradient-to-br from-green-50 to-teal-50 p-5 md:p-6 rounded-2xl shadow-lg border border-green-100">
+                <h2 id="labdhi-title" class="text-2xl md:text-3xl font-bold text-green-800 font-lang">
+                    પૂજ્ય પંન્યાસ ભગવંત... શ્રી લબ્ધીવલ્લભ વિજયજી મહારાજા
+                </h2>
+                <div class="mt-4 space-y-4">
+                    <!-- Summary -->
+                    <div>
+                        <h3 id="labdhi-subtitle" class="text-lg font-semibold text-green-700 font-lang">
+                            મુખ્ય વિષય: નૂતનતા, નિર્મળતા અને નિર્વિકલ્પતા
+                        </h3>
+                        <p id="labdhi-desc" class="text-base text-gray-700 mt-1 font-lang">
+                            આ પ્રવચન શાશ્વત નૂતનતા (Eternal Newness) ની વિભાવના સમજાવે છે, જે પરમાત્મા સાથે જોડાવાથી જ મળે છે. તેને પામવા માટે ત્રણ મુખ્ય પ્રાર્થનાઓ સૂચવવામાં આવી છે: નિર્મળતા, નેહ (પ્રભુ પ્રેમ), અને નિર્વિકલ્પતા.
+                        </p>
+                    </div>
+
+                    <!-- Video Links -->
+                    <div>
+                        <h4 id="labdhi-video-title" class="text-md font-semibold text-gray-800 mb-3 font-lang">વિડિઓ સારાંશ (Video Summary)</h4>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="https://youtu.be/AqaJ0vyt_iQ" target="_blank" class="video-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" /></svg>
+                                <span class="font-lang" data-lang-key="video-gu">ગુજરાતી</span>
+                            </a>
+                            <a href="https://youtu.be/xGqjAVmTRuk" target="_blank" class="video-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" /></svg>
+                                <span class="font-lang" data-lang-key="video-hi">हिन्दी</span>
+                            </a>
+                            <a href="https://youtu.be/GY2CA1GYyPw" target="_blank" class="video-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-red-600" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd" /></svg>
+                                <span class="font-lang" data-lang-key="video-en">English</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Other Links -->
+                    <div>
+                        <h4 id="labdhi-links-title" class="text-md font-semibold text-gray-800 mb-3 mt-4 font-lang">વધુ માહિતી (More Info)</h4>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <a href="labdhi-info.html" target="_blank" class="video-link">
+                                <span class="font-lang" data-lang-key="labdhi-info">વિગતવાર સારાંશ</span>
+                            </a>
+                            <a href="labdhi-info-graph.html" target="_blank" class="video-link">
+                                <span class="font-lang" data-lang-key="labdhi-graph">નૂતનતાનો માર્ગ (ગ્રાફ)</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center mt-8 pt-6 border-t border-gray-200">
+            <p id="contact-name" class="text-lg font-semibold text-gray-800 font-lang">Manish V. Shah</p>
+            <p id="contact-details" class="text-base text-gray-600 font-lang">WhatsApp: 94299 26447 (Vadodara)</p>
+        </footer>
+
+    </div>
+
+    <!-- Inbuilt JavaScript -->
+    <script>
+        // Store all text content in a single object
+        const translations = {
+            gu: {
+                htmlLang: "gu",
+                title: "હિતશિક્ષા - શ્રી સિદ્ધવડ, પાલીતાણા",
+                mainTitle: "હિતશિક્ષા",
+                eventDate: "તા 22/10/2025",
+                eventLocation: "સ્થળ :- શ્રી સિદ્ધવડ... પાલીતાણા",
+                langGu: "ગુજરાતી",
+                langHi: "हिन्दी",
+                langEn: "English",
+                yashTitle: "પૂજ્ય પંન્યાસ ભગવંત... શ્રી યશરત્ન વિજયજી મહારાજા",
+                yashSubtitle: "મુખ્ય વિષય: નવા વર્ષનો સાચો અર્થ અને 'નમો' ની સાધના",
+                yashDesc: "આ પ્રવચનમાં નવા વર્ષની સાચી નૂતનતા પર ભાર મૂકવામાં આવ્યો છે, જે આધ્યાત્મિક પરિવર્તનથી આવે છે. કેન્દ્રીય સાધના 'નમો' છે, જેના પાંચ ગહન અર્થો છે: ભક્તિ, સમર્પણ, મૈત્રી, તૃપ્તિ અને સર્વસ્વીકાર.",
+                videoSummary: "વિડિઓ સારાંશ",
+                moreInfo: "વધુ માહિતી",
+                yashInfo: "વિગતવાર સારાંશ",
+                yashGraph: "'નમો' સાધના (ગ્રાફ)",
+                labdhiTitle: "પૂજ્ય પંન્યાસ ભગવંત... શ્રી લબ્ધીવલ્લભ વિજયજી મહારાજા",
+                labdhiSubtitle: "મુખ્ય વિષય: નૂતનતા, નિર્મળતા અને નિર્વિકલ્પતા",
+                labdhiDesc: "આ પ્રવચન શાશ્વત નૂતનતા (Eternal Newness) ની વિભાવના સમજાવે છે, જે પરમાત્મા સાથે જોડાવાથી જ મળે છે. તેને પામવા માટે ત્રણ મુખ્ય પ્રાર્થનાઓ સૂચવવામાં આવી છે: નિર્મળતા, નેહ (પ્રભુ પ્રેમ), અને નિર્વિકલ્પતા.",
+                labdhiInfo: "વિગતવાર સારાંશ",
+                labdhiGraph: "નૂતનતાનો માર્ગ (ગ્રાફ)",
+                contactName: "Manish V. Shah",
+                contactDetails: "WhatsApp: 94299 26447 (Vadodara)",
+                videoGu: "ગુજરાતી",
+                videoHi: "हिन्दी",
+                videoEn: "English"
+            },
+            hi: {
+                htmlLang: "hi",
+                title: "हितशिक्षा - श्री सिद्धवड, पालीताणा",
+                mainTitle: "हितशिक्षा",
+                eventDate: "ता 22/10/2025",
+                eventLocation: "स्थल :- श्री सिद्धवड... पालीताणा",
+                langGu: "ગુજરાતી",
+                langHi: "हिन्दी",
+                langEn: "English",
+                yashTitle: "पूज्य पंन्यास भगवंत... श्री यशोरत्न विजयजी महाराजा",
+                yashSubtitle: "मुख्य विषय: नए साल का सही अर्थ और 'नमो' की साधना",
+                yashDesc: "इस प्रवचन में नए साल की सच्ची नवीनता पर जोर दिया गया है, जो आध्यात्मिक परिवर्तन से आती है। केंद्रीय साधना 'नमो' है, जिसके पांच गहन अर्थ हैं: भक्ति, समर्पण, मैत्री, तृप्ति और सर्व-स्वीकार।",
+                videoSummary: "वीडियो सारांश",
+                moreInfo: "अधिक जानकारी",
+                yashInfo: "विस्तृत सारांश",
+                yashGraph: "'नमो' साधना (ग्राफ)",
+                labdhiTitle: "पूज्य पंन्यास भगवंत... श्री लब्धिवल्लभ विजयजी महाराजा",
+                labdhiSubtitle: "मुख्य विषय: नूतनता, निर्मलता और निर्विकल्पता",
+                labdhiDesc: "यह प्रवचन शाश्वत नवीनता (Eternal Newness) की अवधारणा की व्याख्या करता है, जो केवल परमात्मा से जुड़ने से ही प्राप्त होती है। इसे प्राप्त करने के लिए तीन मुख्य प्रार्थनाएँ सुझाई गई हैं: निर्मलता, नेह (प्रभु प्रेम), और निर्विकल्पता।",
+                labdhiInfo: "विस्तृत सारांश",
+                labdhiGraph: "नवीनता का मार्ग (ग्राफ)",
+                contactName: "Manish V. Shah",
+                contactDetails: "WhatsApp: 94299 26447 (Vadodara)",
+                videoGu: "ગુજરાતી",
+                videoHi: "हिन्दी",
+                videoEn: "English"
+            },
+            en: {
+                htmlLang: "en",
+                title: "Hitshiksha - Shri Siddhavad, Palitana",
+                mainTitle: "Hitshiksha",
+                eventDate: "Date 22/10/2025",
+                eventLocation: "Venue :- Shri Siddhavad... Palitana",
+                langGu: "ગુજરાતી",
+                langHi: "हिन्दी",
+                langEn: "English",
+                yashTitle: "Pujya Panyas Bhagwant... Shri Yashoratna Vijayji Maharaja",
+                yashSubtitle: "Main Theme: The True Meaning of the New Year and the Sadhana of 'Namo'",
+                yashDesc: "This discourse emphasizes the true novelty of the New Year, which comes from spiritual transformation. The central practice is 'Namo', which has five profound meanings: Devotion, Surrender, Friendship, Contentment, and Universal Acceptance.",
+                videoSummary: "Video Summary",
+                moreInfo: "More Info",
+                yashInfo: "Detailed Summary",
+                yashGraph: "'Namo' Sadhana (Graph)",
+                labdhiTitle: "Pujya Panyas Bhagwant... Shri Labdhivallabh Vijayji Maharaja",
+                labdhiSubtitle: "Main Theme: Novelty, Purity, and Equanimity",
+                labdhiDesc: "This discourse explains the concept of Eternal Newness, which is attained only by connecting with the Divine. Three main prayers are suggested to achieve it: Purity, 'Neh' (Devotion), and Equanimity.",
+                labdhiInfo: "Detailed Summary",
+                labdhiGraph: "Path to Novelty (Graph)",
+                contactName: "Manish V. Shah",
+                contactDetails: "WhatsApp: 94299 26447 (Vadodara)",
+                videoGu: "ગુજરાતી",
+                videoHi: "हिन्दी",
+                videoEn: "English"
+            }
+        };
+
+        // Get all elements that need translation
+        const elements = {
+            htmlTag: document.documentElement,
+            docTitle: document.title,
+            mainTitle: document.getElementById('main-title'),
+            eventDate: document.getElementById('event-date'),
+            eventLocation: document.getElementById('event-location'),
+            btnGu: document.getElementById('btn-gu'),
+            btnHi: document.getElementById('btn-hi'),
+            btnEn: document.getElementById('btn-en'),
+            
+            yashTitle: document.getElementById('yash-title'),
+            yashSubtitle: document.getElementById('yash-subtitle'),
+            yashDesc: document.getElementById('yash-desc'),
+            yashVideoTitle: document.getElementById('yash-video-title'),
+            yashLinksTitle: document.getElementById('yash-links-title'),
+            yashInfo: document.querySelector('[data-lang-key="yash-info"]'),
+            yashGraph: document.querySelector('[data-lang-key="yash-graph"]'),
+
+            labdhiTitle: document.getElementById('labdhi-title'),
+            labdhiSubtitle: document.getElementById('labdhi-subtitle'),
+            labdhiDesc: document.getElementById('labdhi-desc'),
+            labdhiVideoTitle: document.getElementById('labdhi-video-title'),
+            labdhiLinksTitle: document.getElementById('labdhi-links-title'),
+            labdhiInfo: document.querySelector('[data-lang-key="labdhi-info"]'),
+            labdhiGraph: document.querySelector('[data-lang-key="labdhi-graph"]'),
+            
+            contactName: document.getElementById('contact-name'),
+            contactDetails: document.getElementById('contact-details'),
+
+            videoGuLinks: document.querySelectorAll('[data-lang-key="video-gu"]'),
+            videoHiLinks: document.querySelectorAll('[data-lang-key="video-hi"]'),
+            videoEnLinks: document.querySelectorAll('[data-lang-key="video-en"]')
+        };
+
+        // Function to change language
+        function changeLanguage(lang) {
+            const content = translations[lang];
+
+            // Set HTML lang attribute
+            elements.htmlTag.lang = content.htmlLang;
+            
+            // Update page title
+            document.title = content.title;
+
+            // Update header
+            elements.mainTitle.textContent = content.mainTitle;
+            elements.eventDate.textContent = content.eventDate;
+            elements.eventLocation.textContent = content.eventLocation;
+
+            // Update lang buttons text
+            elements.btnGu.textContent = content.langGu;
+            elements.btnHi.textContent = content.langHi;
+            elements.btnEn.textContent = content.langEn;
+
+            // Update Yashoratna Vijayji Card
+            elements.yashTitle.textContent = content.yashTitle;
+            elements.yashSubtitle.textContent = content.yashSubtitle;
+            elements.yashDesc.textContent = content.yashDesc;
+            elements.yashVideoTitle.textContent = content.videoSummary;
+            elements.yashLinksTitle.textContent = content.moreInfo;
+            elements.yashInfo.textContent = content.yashInfo;
+            elements.yashGraph.textContent = content.yashGraph;
+
+            // Update Labdhivallabh Vijayji Card
+            elements.labdhiTitle.textContent = content.labdhiTitle;
+            elements.labdhiSubtitle.textContent = content.labdhiSubtitle;
+            elements.labdhiDesc.textContent = content.labdhiDesc;
+            elements.labdhiVideoTitle.textContent = content.videoSummary;
+            elements.labdhiLinksTitle.textContent = content.moreInfo;
+            elements.labdhiInfo.textContent = content.labdhiInfo;
+            elements.labdhiGraph.textContent = content.labdhiGraph;
+
+            // Update Footer
+            elements.contactName.textContent = content.contactName;
+            elements.contactDetails.textContent = content.contactDetails;
+            
+            // Update all video link buttons
+            elements.videoGuLinks.forEach(el => el.textContent = content.videoGu);
+            elements.videoHiLinks.forEach(el => el.textContent = content.videoHi);
+            elements.videoEnLinks.forEach(el => el.textContent = content.videoEn);
+
+            // Update active button style
+            const allButtons = document.querySelectorAll('.lang-btn');
+            allButtons.forEach(btn => btn.classList.remove('active'));
+            document.getElementById(`btn-${lang}`).classList.add('active');
+        }
+
+        // Load default language (Gujarati) on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            changeLanguage('gu');
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="gu"> <!-- Default language is Gujarati -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>શ્રી લબ્ધીવલ્લભ વિજયજી મહારાજાનું પ્રવચન</title>
+    <!-- Load Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Using Inter font as a clean, modern default */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fefcf9; /* A very light, warm off-white */
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Inter', sans-serif;
+            font-weight: 700;
+        }
+
+        /* Style for the language buttons */
+        .lang-btn {
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        /* Style for the active language button */
+        .lang-btn.active {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        /* Custom colors matching a spiritual/calm theme */
+        :root {
+            --theme-primary: #f97316; /* Orange */
+            --theme-secondary: #0ea5e9; /* Sky Blue */
+            --theme-text: #44403c; /* Stone */
+            --theme-heading: #c2410c; /* Darker Orange */
+        }
+
+        /* Applying custom colors with Tailwind */
+        .text-theme-heading { color: var(--theme-heading); }
+        .bg-theme-secondary { background-color: var(--theme-secondary); }
+        .bg-theme-primary { background-color: var(--theme-primary); }
+        .text-theme-text { color: var(--theme-text); }
+        
+        /* Card style for content blocks */
+        .content-card {
+            background-color: #ffffff;
+            border-radius: 0.75rem; /* 12px */
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            border: 1px solid #f1f1f1;
+            margin-bottom: 1.5rem; /* 24px */
+            padding: 1.5rem; /* 24px */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Main Container -->
+    <div class="max-w-3xl mx-auto p-4 sm:p-6">
+
+        <!-- Header -->
+        <header class="text-center mb-6">
+            <h1 id="main-title" class="text-3xl md:text-4xl font-bold text-theme-heading mb-2">
+                <!-- Title will be inserted by JS -->
+            </h1>
+            <p id="sub-title" class="text-lg text-theme-text">
+                <!-- Subtitle will be inserted by JS -->
+            </p>
+        </header>
+
+        <!-- Language Switcher -->
+        <nav class="sticky top-0 z-10 bg-white/90 backdrop-blur-md rounded-xl shadow-md p-4 mb-8">
+            <div class="flex justify-center gap-3 sm:gap-4">
+                <button id="btn-gu" onclick="changeLanguage('gu')" 
+                        class="lang-btn active w-full sm:w-auto px-6 py-3 rounded-lg font-semibold text-white bg-theme-primary focus:outline-none focus:ring-2 focus:ring-orange-400">
+                    ગુજરાતી
+                </button>
+                <button id="btn-hi" onclick="changeLanguage('hi')" 
+                        class="lang-btn w-full sm:w-auto px-6 py-3 rounded-lg font-semibold text-white bg-theme-secondary focus:outline-none focus:ring-2 focus:ring-sky-400">
+                    हिन्दी
+                </button>
+                <button id="btn-en" onclick="changeLanguage('en')" 
+                        class="lang-btn w-full sm:w-auto px-6 py-3 rounded-lg font-semibold text-white bg-gray-600 focus:outline-none focus:ring-2 focus:ring-gray-500">
+                    English
+                </button>
+            </div>
+        </nav>
+
+        <!-- Content Area -->
+        <main id="content-area" class="text-lg leading-relaxed text-theme-text">
+            <!-- Content will be injected here by JavaScript -->
+        </main>
+
+        <!-- Footer with Contact Info -->
+        <footer class="text-center mt-12 pt-6 border-t border-gray-200">
+            <p id="contact-info" class="text-gray-700 font-semibold">
+                <!-- Contact info will be inserted by JS -->
+            </p>
+        </footer>
+
+    </div>
+
+    <!-- Inbuilt JavaScript -->
+    <script>
+        // --- CONTENT DATABASE ---
+        // All text is stored here in three languages
+        const content = {
+            gu: {
+                title: "નૂતનતા, નિર્મળતા અને નિર્વિકલ્પતા",
+                subtitle: "પૂ. પંન્યાસ ભગવંત શ્રી લબ્ધીવલ્લભ વિજયજી મહારાજાના પ્રવચનનું સંશ્લેષણ",
+                docTitle: "શ્રી લબ્ધીવલ્લભ વિજયજી મહારાજાનું પ્રવચન",
+                theme1: {
+                    title: "૧. નૂતનતાનો સાચો અર્થ",
+                    intro: "પ્રવચનનો પ્રારંભ 'નૂતન વર્ષ'ના સંદર્ભમાં 'નૂતન' શબ્દના તાત્વિક અર્થથી થાય છે. સાચી નૂતનતા ભૌતિક નહીં, પણ આધ્યાત્મિક છે.",
+                    points: [
+                        {
+                            title: "ભૌતિક નવીનતાનો ભ્રમ",
+                            text: "જે વસ્તુ ઉત્પન્ન થાય છે તે ક્યારેય સાચી રીતે નવી હોતી નથી. તે પદાર્થનું માત્ર રૂપાંતરણ છે. નવી બિલ્ડીંગ કે પુલ પણ સમય જતાં ખંડેર બની જાય છે. સંસારનો કોઈપણ પરમાણુ નવો નથી."
+                        },
+                        {
+                            title: "શાશ્વત નૂતનતા",
+                            text: "સાચી નૂતનતા એ તત્વમાં છે જેની ઉત્પત્તિ કે વિનાશ નથી—જે શાશ્વત છે. આ શાશ્વત તત્વ કેવળ પરમાત્મા છે. પરમાત્મા સાથેનું જોડાણ જ શાશ્વત નૂતનતા આપે છે."
+                        },
+                        {
+                            title: "નૂતન વર્ષનો ઉદ્દેશ્ય",
+                            text: "નવા વર્ષનો હેતુ ભૌતિક પદાર્થો સાથે નહીં, પરંતુ પરમના સ્પર્શ સાથે, મોહ નહીં પણ મહાવીર (પરમાત્મા) સાથે જોડાવાનો હોવો જોઈએ."
+                        }
+                    ]
+                },
+                theme2: {
+                    title: "૨. પરમાત્માને ત્રણ પ્રાર્થનાઓ",
+                    intro: "શાશ્વત નૂતનતા પ્રાપ્ત કરવા માટે, આત્મિક શુદ્ધિ માટે ત્રણ વિશિષ્ટ પ્રાર્થનાઓ સૂચવવામાં આવી છે.",
+                    points: [
+                        {
+                            title: "પ્રાર્થના ૧: નિર્મળતા (Purity)",
+                            text: "ભૌતિક પદાર્થો નહીં, પણ આંતરિક શુદ્ધિ માંગો. એવી સંવેદનશીલતા કે નાનકડું પાપ પણ હૃદયને વ્યથિત કરી દે અને પશ્ચાતાપના આંસુ વહે. બધા પાપોનું મૂળ 'જોડાણ' છે, તેથી આ સર્વ જોડાણથી મુક્તિની પ્રાર્થના છે."
+                        },
+                        {
+                            title: "પ્રાર્થના ૨: નેહ (Devotion)",
+                            text: "પરમાત્મા પ્રત્યે અનન્ય પ્રેમ. જ્યારે દુનિયાના બધા જોડાણ તૂટી જાય, ત્યારે જોડાવાનું એકમાત્ર સરનામું પરમાત્મા બને. પ્રભુનું નામ લેતા જ આંસુ વહે. ભગવાન ભાવના ભૂખ્યા છે, ભૌતિક વસ્તુઓના નહીં."
+                        },
+                        {
+                            title: "પ્રાર્થના ૩: નિર્વિકલ્પતા (Equanimity)",
+                            text: "આ નિર્મળતા અને નેહનું પરિણામ છે. એક એવી અવસ્થા જ્યાં કોઈ વિકલ્પ, અભિપ્રાય કે વિચાર ન હોય. મન સંપૂર્ણપણે વિલીન થઈ ગયું હોય. આ અવસ્થામાં નવા કર્મોનો આશ્રવ અટકી જાય છે."
+                        }
+                    ]
+                },
+                theme3: {
+                    title: "૩. નિર્વિકલ્પતા પ્રાપ્ત કરવાના ત્રણ સિદ્ધાંતો",
+                    intro: "નિર્વિકલ્પતાની અવસ્થા સુધી પહોંચવા માટે ત્રણ માનસિક વલણ અપનાવવા જરૂરી છે, જેના માટે ૧૦૦% સ્વીકાર અનિવાર્ય છે.",
+                    points: [
+                        {
+                            title: "સિદ્ધાંત ૧: જે થાય છે તે બધું જ બરાબર છે.",
+                            text: "ઘટનાઓને 'સારી' (રાગ) કે 'ખરાબ' (દ્વેષ) ન ગણો. 'બરાબર છે' માનવાથી સમતા જળવાય છે. બધું જ જ્ઞાનીઓના જ્ઞાનમાં દેખાયેલા ક્રમ અનુસાર પૂર્વ-નિશ્ચિત છે. (ઉદાહરણ: મયણા સુંદરી)"
+                        },
+                        {
+                            title: "સિદ્ધાંત ૨: આપણે કશું જ કરી શકતા નથી, માત્ર જાણી શકીએ છીએ.",
+                            text: "આપણે 'કર્તા' નથી, માત્ર 'જ્ઞાતા' (જાણનાર) અને 'દ્રષ્ટા' (જોનાર) છીએ. કર્તાપણાના અહંકારનો ત્યાગ કરો. આપણું સ્વરૂપ 'જ્ઞાન' છે, 'ક્રિયા' નહીં."
+                        },
+                        {
+                            title: "સિદ્ધાંત ૩: કારણ વગર આનંદમાં રહેવું.",
+                            text: "સાચો આનંદ નિરપેક્ષ અને અકારણ હોય છે. આનંદ માટે કારણ શોધવાથી જ દુઃખની શરૂઆત થાય છે. આપણું અસ્તિત્વ જ સ્વયં આનંદ છે. કોઈપણ બાહ્ય કારણ વગર પ્રસન્ન રહેવાની આદત કેળવો."
+                        }
+                    ]
+                },
+                conclusion: {
+                    title: "સાધનાનો સાર",
+                    text: "આ ત્રણ સિદ્ધાંતો (સ્વીકૃતિ, અકર્તાભાવ, અકારણ આનંદ) અને ત્રણ પ્રાર્થનાઓ (નિર્મળતા, નેહ, નિર્વિકલ્પતા) દ્વારા વ્યક્તિ સાચી અને શાશ્વત નૂતનતાને પ્રાપ્ત કરી શકે છે અને પોતાના નૂતન વર્ષને સાર્થક બનાવી શકે છે."
+                },
+                contact: "મનીષ વી. શાહ | વોટ્સએપ: ૯૪૨૯૯ ૨૬૪૪૭ | (વડોદરા)"
+            },
+            hi: {
+                title: "नूतनता, निर्मलता और निर्विकल्पता",
+                subtitle: "पू. पंन्यास भगवंत श्री लब्धिवल्लभ विजयजी महाराजा के प्रवचन का संश्लेषण",
+                docTitle: "श्री लब्धिवल्लभ विजयजी महाराजा का प्रवचन",
+                theme1: {
+                    title: "१. नूतनता का सच्चा अर्थ",
+                    intro: "प्रवचन का प्रारम्भ 'नूतन वर्ष' के संदर्भ में 'नूतन' शब्द के तात्विक अर्थ से होता है। सच्ची नूतनता भौतिक नहीं, बल्कि आध्यात्मिक है।",
+                    points: [
+                        {
+                            title: "भौतिक नवीनता का भ्रम",
+                            text: "जो वस्तु उत्पन्न होती है वह कभी भी सही मायने में नई नहीं होती। यह पदार्थ का केवल रूपांतरण है। नई इमारतें या पुल भी समय के साथ खंडहर बन जाते हैं। संसार का कोई भी परमाणु नया नहीं है।"
+                        },
+                        {
+                            title: "शाश्वत नूतनता",
+                            text: "सच्ची नूतनता उस तत्व में है जिसका न कोई आरम्भ है न अंत—जो शाश्वत है। यह शाश्वत तत्व केवल परमात्मा है। परमात्मा के साथ जुड़ना ही शाश्वत नूतनता देता है।"
+                        },
+                        {
+                            title: "नूतन वर्ष का उद्देश्य",
+                            text: "नए साल का उद्देश्य भौतिक पदार्थों से नहीं, बल्कि परम के स्पर्श से, मोह से नहीं बल्कि महावीर (परमात्मा) से जुड़ने का होना चाहिए।"
+                        }
+                    ]
+                },
+                theme2: {
+                    title: "२. परमात्मा से तीन प्रार्थनाएँ",
+                    intro: "शाश्वत नूतनता प्राप्त करने के लिए, आत्मिक शुद्धि के लिए तीन विशिष्ट प्रार्थनाएँ सुझाई गई हैं।",
+                    points: [
+                        {
+                            title: "प्रार्थना १: निर्मलता (Purity)",
+                            text: "भौतिक वस्तुएं नहीं, बल्कि आंतरिक शुद्धि मांगें। ऐसी संवेदनशीलता कि छोटा सा पाप भी हृदय को व्यथित कर दे और पश्चाताप के आंसू बह निकलें। सभी पापों का मूल 'जुड़ाव' है, इसलिए यह सभी जुड़ाव से मुक्ति की प्रार्थना है।"
+                        },
+                        {
+                            title: "प्रार्थना २: नेह (Devotion)",
+                            text: "परमात्मा के प्रति अनन्य प्रेम। जब दुनिया के सारे जुड़ाव टूट जाएं, तो जुड़ने का एकमात्र पता परमात्मा बनें। प्रभु का नाम लेते ही आंसू बह निकलें। भगवान भाव के भूखे हैं, भौतिक वस्तुओं के नहीं।"
+                        },
+                        {
+                            title: "प्रार्थना ३: निर्विकल्पता (Equanimity)",
+                            text: "यह निर्मलता और नेह का परिणाम है। एक ऐसी अवस्था जहाँ कोई विकल्प, राय या विचार न हो। मन पूरी तरह से विलीन हो गया हो। इस अवस्था में नए कर्मों का आना रुक जाता है।"
+                        }
+                    ]
+                },
+                theme3: {
+                    title: "३. निर्विकल्पता प्राप्त करने के तीन सिद्धांत",
+                    intro: "निर्विकल्पता की अवस्था तक पहुँचने के लिए तीन मानसिक दृष्टिकोण अपनाना आवश्यक है, जिसके लिए १००% स्वीकृति अनिवार्य है।",
+                    points: [
+                        {
+                            title: "सिद्धांत १: जो होता है, वह सब ठीक है।",
+                            text: "घटनाओं को 'अच्छा' (राग) या 'बुरा' (द्वेष) न समझें। 'ठीक है' मानने से समता बनी रहती है। सब कुछ ज्ञानियों के ज्ञान में देखे गए क्रम के अनुसार पूर्व-निश्चित है। (उदाहरण: मयणा सुंदरी)"
+                        },
+                        {
+                            title: "सिद्धांत २: हम कुछ नहीं कर सकते, केवल जान सकते हैं।",
+                            text: "हम 'कर्ता' नहीं हैं, केवल 'ज्ञाता' (जानने वाले) और 'द्रष्टा' (देखने वाले) हैं। कर्तापन के अहंकार का त्याग करें। हमारा स्वरूप 'ज्ञान' है, 'क्रिया' नहीं।"
+                        },
+                        {
+                            title: "सिद्धांत ३: बिना कारण के आनंद में रहना।",
+                            text: "सच्चा आनंद निरपेक्ष और अकारण होता है। आनंद के लिए कारण खोजना ही दुःख की शुरुआत है। हमारा अस्तित्व ही स्वयं आनंद है। बिना किसी बाहरी कारण के प्रसन्न रहने की आदत डालें।"
+                        }
+                    ]
+                },
+                conclusion: {
+                    title: "साधना का सार",
+                    text: "इन तीन सिद्धांतों (स्वीकृति, अकर्ताभाव, अकारण आनंद) और तीन प्रार्थनाओं (निर्मलता, नेह, निर्विकल्पता) के द्वारा व्यक्ति सच्ची और शाश्वत नूतनता को प्राप्त कर सकता है और अपने नूतन वर्ष को सार्थक बना सकता है।"
+                },
+                contact: "मनीष वी. शाह | व्हाट्सएप: ९४२९९ २६४४७ | (वडोदरा)"
+            },
+            en: {
+                title: "Novelty, Purity, and Equanimity",
+                subtitle: "A Synthesis of the Discourse by P. Panyas Bhagwant Shri Labdhivallabh Vijayji Maharaja",
+                docTitle: "Discourse by Shri Labdhivallabh Vijayji Maharaja",
+                theme1: {
+                    title: "1. The True Meaning of Novelty",
+                    intro: "The discourse begins with the philosophical meaning of 'New' in the context of the 'New Year'. True novelty is not material, but spiritual.",
+                    points: [
+                        {
+                            title: "The Illusion of Material Novelty",
+                            text: "Anything that is 'produced' is never truly new. It is merely a transformation of matter. New buildings or bridges eventually decay. No atom in this world is new."
+                        },
+                        {
+                            title: "Eternal Novelty",
+                            text: "True novelty lies in that which is eternal—which has no beginning or end. This eternal element is only the Divine (Parmatma). Connection with the Divine is what grants eternal novelty."
+                        },
+                        {
+                            title: "The Purpose of the New Year",
+                            text: "The goal of the new year should not be to connect with transient objects, but to connect with the eternal, to connect not with delusion but with the Divine."
+                        }
+                    ]
+                },
+                theme2: {
+                    title: "2. Three Prayers to the Divine",
+                    intro: "To attain this eternal novelty, three specific prayers for inner purification are suggested.",
+                    points: [
+                        {
+                            title: "Prayer 1: Nirmalata (Purity)",
+                            text: "Ask not for material things, but for inner purity. A sensitivity so profound that even a small sin causes deep anguish and tears of repentance. The root of all sin is 'attachment', so this is a prayer for freedom from all attachments."
+                        },
+                        {
+                            title: "Prayer 2: Neh (Devotion)",
+                            text: "Singular, intense love for the Divine. When all worldly attachments break, the only address for attachment becomes the Divine. Chanting His name brings tears. God is 'hungry' for pure feeling, not for material offerings."
+                        },
+                        {
+                            title: "Prayer 3: Nirvikalpata (Equanimity)",
+                            text: "This is the result of Purity and Devotion. It is a state with no options, opinions, or thoughts. The mind is completely dissolved. In this state, the influx of new karma stops."
+                        }
+                    ]
+                },
+                theme3: {
+                    title: "3. Three Principles to Achieve Equanimity",
+                    intro: "To reach the state of equanimity, three mental attitudes are necessary, which require 100% acceptance.",
+                    points: [
+                        {
+                            title: "Principle 1: Whatever happens is all right.",
+                            text: "Don't label events as 'good' (creates attachment/Raag) or 'bad' (creates aversion/Dvesh). 'All right' maintains equanimity. Everything is pre-scripted as seen in the knowledge of the Enlightened Ones (Gnanis). (Example: Mayana Sundari)"
+                        },
+                        {
+                            title: "Principle 2: We can do nothing, only know.",
+                            text: "We are not the 'doer' (Karta), only the 'knower' (Gnata) and 'seer' (Drashta). Renounce the ego of doership. Our true nature is 'knowledge', not 'action'."
+                        },
+                        {
+                            title: "Principle 3: Be happy without a reason.",
+                            text: "True joy is unconditional. The search for a reason for happiness is the very beginning of sorrow. Our existence itself is joy. Cultivate the habit of being happy for no external reason."
+                        }
+                    ]
+                },
+                conclusion: {
+                    title: "The Essence of the Practice",
+                    text: "Through these three principles (Acceptance, Non-doership, Reasonless Joy) and three prayers (Purity, Devotion, Equanimity), one can attain true, eternal novelty and make the New Year truly meaningful."
+                },
+                contact: "Manish V. Shah | WhatsApp: 94299 26447 | (Vadodara)"
+            }
+        };
+
+        // --- SCRIPT LOGIC ---
+
+        const mainTitle = document.getElementById('main-title');
+        const subTitle = document.getElementById('sub-title');
+        const contentArea = document.getElementById('content-area');
+        const contactInfo = document.getElementById('contact-info');
+        const buttons = {
+            gu: document.getElementById('btn-gu'),
+            hi: document.getElementById('btn-hi'),
+            en: document.getElementById('btn-en')
+        };
+
+        // Function to build the HTML for the content
+        function buildContentHTML(data) {
+            let html = '';
+
+            // Helper function to create a content card
+            const createCard = (content) => `<div class="content-card">${content}</div>`;
+
+            // Helper function to create a sub-point
+            const createPoint = (point) => `
+                <div class="mt-4">
+                    <h3 class="text-xl font-semibold text-theme-heading">${point.title}</h3>
+                    <p class="mt-1">${point.text}</p>
+                </div>`;
+
+            // Theme 1
+            let theme1Content = `
+                <h2 class="text-2xl md:text-3xl font-bold mb-3">${data.theme1.title}</h2>
+                <p class="mb-4">${data.theme1.intro}</p>
+                ${data.theme1.points.map(createPoint).join('')}
+            `;
+            html += createCard(theme1Content);
+
+            // Theme 2
+            let theme2Content = `
+                <h2 class="text-2xl md:text-3xl font-bold mb-3">${data.theme2.title}</h2>
+                <p class="mb-4">${data.theme2.intro}</p>
+                ${data.theme2.points.map(createPoint).join('')}
+            `;
+            html += createCard(theme2Content);
+
+            // Theme 3
+            let theme3Content = `
+                <h2 class="text-2xl md:text-3xl font-bold mb-3">${data.theme3.title}</h2>
+                <p class="mb-4">${data.theme3.intro}</p>
+                ${data.theme3.points.map(createPoint).join('')}
+            `;
+            html += createCard(theme3Content);
+
+            // Conclusion
+            let conclusionContent = `
+                <h2 class="text-2xl md:text-3xl font-bold mb-3">${data.conclusion.title}</h2>
+                <p>${data.conclusion.text}</p>
+            `;
+            html += createCard(conclusionContent);
+
+            return html;
+        }
+
+        // Main function to change the language
+        function changeLanguage(lang) {
+            // Get the data for the selected language
+            const data = content[lang];
+
+            // Update page titles
+            mainTitle.textContent = data.title;
+            subTitle.textContent = data.subtitle;
+            document.title = data.docTitle;
+            document.documentElement.lang = lang;
+
+            // Update content
+            contentArea.innerHTML = buildContentHTML(data);
+            
+            // Update contact info
+            contactInfo.textContent = data.contact;
+
+            // Update button styles
+            // Reset all buttons
+            Object.values(buttons).forEach(btn => {
+                btn.classList.remove('active');
+                btn.classList.add('opacity-70'); // Dim inactive buttons
+            });
+            
+            // Activate the selected button
+            buttons[lang].classList.add('active');
+            buttons[lang].classList.remove('opacity-70');
+        }
+
+        // --- INITIALIZATION ---
+        // Load the default language (Gujarati) on page load
+        window.onload = () => {
+            changeLanguage('gu');
+        };
+    </script>
+
+</body>
+</html>
